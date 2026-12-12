@@ -1,6 +1,190 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "stories": [
+{
+"id": "gol-sword-banner",
+"t": "Try the demo for Sword & Banner, a pixel-art Mount & Blade meets RTS",
+"u": "https://www.gamingonlinux.com/2026/12/try-the-demo-for-sword-banner-a-pixel-art-mount-blade-meets-rts/",
+"s": "GamingOnLinux",
+"d": "2026-12-10",
+"sum": "Classic pixel battles with a Mount & Blade-style campaign; a demo is out now.",
+"tp": [
+"indie"
+]
+},
+{
+"id": "gol-fulfillment-center",
+"t": "Survive your shift as the last human in Fulfillment Center",
+"u": "https://www.gamingonlinux.com/2026/12/survive-your-shift-as-the-last-human-in-fulfillment-center/",
+"s": "GamingOnLinux",
+"d": "2026-12-10",
+"sum": "Wristwork revealed its third game with a first trailer.",
+"tp": [
+"indie"
+]
+},
+{
+"id": "bd-bioshock-memento",
+"t": "BioShock Memento Mori announced alongside a remake of the original BioShock",
+"u": "https://bloody-disgusting.com/video-games/3978132/bioshock-memento-mori-announced-alongside-remake-of-the-original-bioshock-coming-in-2028-trailer/",
+"s": "Bloody Disgusting",
+"d": "2026-12-11",
+"sum": "A new BioShock and a ground-up remake of the 2007 original are both aiming for 2028.",
+"tp": [
+"horror",
+"releases"
+]
+},
+{
+"id": "tc-instinct-rcs",
+"t": "Instinct brings its AI agent to Google Messages with RCS support",
+"u": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+"s": "TechCrunch",
+"d": "2026-12-10",
+"sum": "The agent now works inside Android's built-in messaging app.",
+"tp": [
+"ai-tools"
+]
+},
+{
+"id": "df-midjourney-v9",
+"t": "Midjourney V9 adds live image previews and 4K upscaling",
+"u": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+"s": "The Defiant",
+"d": "2026-12-09",
+"sum": "Also brings longer prompts and a Thinking mode.",
+"tp": [
+"ai-tools"
+]
+},
+{
+"id": "vg-gemini-transcribe",
+"t": "Google releases Gemini Transcribe models for live and recorded audio",
+"u": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+"s": "The Verge",
+"d": "2026-12-11",
+"sum": "Transcribe Live 1 handles real-time audio and Transcribe 1 handles recordings.",
+"tp": [
+"ai-platforms",
+"ai-tools"
+]
+},
+{
+"id": "9t5-gemini-agents",
+"t": "Google AI Ultra subscribers can now use Gemini in third-party coding agents",
+"u": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+"s": "9to5Google",
+"d": "2026-12-09",
+"sum": "A pilot running to 9 January 2027 lets Ultra plans power tools like OpenCode and Amp with Gemini models.",
+"tp": [
+"ai-platforms",
+"ai-tools"
+]
+},
+{
+"id": "aa-gemini-plugins",
+"t": "Gemini app launches topic-based plugins you call with an @ mention",
+"u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+"s": "Android Authority",
+"d": "2026-12-11",
+"sum": "New plugins cover productivity, travel and business tasks inside the Gemini app.",
+"tp": [
+"ai-platforms",
+"ai-tools"
+]
+},
+{
+"id": "thn-recap-dec7",
+"t": "Weekly recap: AI-powered attacks, fake MCP servers, a new LLM jailbreak and more",
+"u": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+"s": "The Hacker News",
+"d": "2026-12-07",
+"sum": "An FBI warning on autonomous attack frameworks, poisoned coding-agent plugins, Trend Micro's 'sockpuppeting' jailbreak and a Docker Sandboxes flaw that leaks API keys.",
+"tp": [
+"ai-security"
+]
+},
+{
+"id": "fb-ai-hacking-tools",
+"t": "Chinese AI hacking tools are behind an explosion in global cyberattacks",
+"u": "https://forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech",
+"s": "Forbes",
+"d": "2026-12-10",
+"sum": "Criminals are repurposing AI pentest tools like Artex and CyberStrikeAI to automate attacks; Chainalysis took its tools offline for nearly a week after a breach.",
+"tp": [
+"ai-security"
+]
+},
+{
+"id": "thn-fake-mcp",
+"t": "Fake MCP servers on GitHub target Claude and Cursor users with crypto-stealing malware",
+"u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+"s": "The Hacker News",
+"d": "2026-12-03",
+"sum": "Malicious MCP servers posing as crypto exchange tools run a stealer and clipboard hijacker the moment a coding agent starts them.",
+"tp": [
+"ai-security",
+"ai-tools"
+]
+},
+{
+"id": "tx-wreckfest2-editor",
+"t": "Wreckfest 2 adds track modding tools in its latest update",
+"u": "https://traxion.gg/wreckfest-2-adds-track-modding-tools-in-latest-update/",
+"s": "Traxion",
+"d": "2026-12-10",
+"sum": "Update 10 brings a Community Editor for building tracks from 1,000+ assets or imported files, Steam Workshop sharing and a Mod Manager.",
+"tp": [
+"modding"
+]
+},
+{
+"id": "gol-steamos-398",
+"t": "SteamOS 3.9.8 is out with frame timing improvements",
+"u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-8-out-now-bringing-frame-timing-improvements/",
+"s": "GamingOnLinux",
+"d": "2026-12-10",
+"sum": "Smoother frame pacing for the framerate limiter with and without VRR, plus fixes for crashes, HDR saturation and Remote Play on NVIDIA GPUs.",
+"tp": [
+"steamos",
+"steam-machine",
+"perf"
+]
+},
+{
+"id": "gol-heroic-3b3",
+"t": "Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support",
+"u": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-3-adds-humble-bundle-support-plus-improvements-for-itch-io-and-epic-games/",
+"s": "GamingOnLinux",
+"d": "2026-12-12",
+"sum": "Also improves itch.io and Epic support; this is the last test build before 3.0 ships.",
+"tp": [
+"steamos"
+]
+},
+{
+"id": "gol-proton-exp-dec11",
+"t": "Proton Experimental updated with fixes for Attack on Titan 3, Hogwarts Legacy and others",
+"u": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others/",
+"s": "GamingOnLinux",
+"d": "2026-12-12",
+"sum": "Valve's 11 December Proton Experimental update adds fixes for a batch of Windows games.",
+"tp": [
+"steamos"
+]
+},
+{
+"id": "gol-ge-proton-1118",
+"t": "GE-Proton 11-18 brings improvements for controllers, Wayland and video playback",
+"u": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback/",
+"s": "GamingOnLinux",
+"d": "2026-12-12",
+"sum": "The community Proton build updates Wine, DXVK and vkd3d-proton, with fixes for controllers, Wayland windowing and video playback.",
+"tp": [
+"steamos",
+"perf"
+]
+},
 {
 "id": "gol-silksong-sea",
 "t": "Hollow Knight: Silksong – Sea of Sorrow is out now",
@@ -311,17 +495,6 @@
 ]
 },
 {
-"id": "nx-ai-content",
-"t": "Nexus Mods sets out its stance on AI-generated content",
-"u": "https://www.nexusmods.com/portal/news/15654",
-"s": "Nexus Mods",
-"d": "2026-11-03",
-"sum": "The site's position on AI-generated mods after community debate.",
-"tp": [
-"modding"
-]
-},
-{
 "id": "dt-steam-machine-waitlist",
 "t": "Valve ends the Steam Machine waitlist and signals a 2027 price hike",
 "u": "https://www.digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027/",
@@ -353,17 +526,6 @@
 "tp": [
 "steamos",
 "perf"
-]
-},
-{
-"id": "dl-fold8-nov",
-"t": "Samsung's November update: Galaxy Z Fold 8 series up next",
-"u": "https://droid-life.com/2026/11/19/samsung-november-updates-galaxy-z-fold-8-series-up-next/",
-"s": "Droid Life",
-"d": "2026-11-19",
-"sum": "The November security patch reaches the Fold 8 and Fold 8 Ultra, which should be early in line for One UI 9.5.",
-"tp": [
-"fold"
 ]
 },
 {
@@ -596,17 +758,6 @@
 "tp": [
 "ai-tools",
 "steamos"
-]
-},
-{
-"id": "anth-fable-mythos",
-"t": "Anthropic introduces Claude Fable 5.2 and Claude Mythos 5.2",
-"u": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-"s": "Anthropic",
-"d": "2026-11-09",
-"sum": "Anthropic calls them its most capable models for technical work.",
-"tp": [
-"ai-platforms"
 ]
 }
 ]
