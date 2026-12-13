@@ -1,764 +1,866 @@
 {
-"updated": "2026-12-12",
-"stories": [
-{
-"id": "gol-sword-banner",
-"t": "Try the demo for Sword & Banner, a pixel-art Mount & Blade meets RTS",
-"u": "https://www.gamingonlinux.com/2026/12/try-the-demo-for-sword-banner-a-pixel-art-mount-blade-meets-rts/",
-"s": "GamingOnLinux",
-"d": "2026-12-10",
-"sum": "Classic pixel battles with a Mount & Blade-style campaign; a demo is out now.",
-"tp": [
-"indie"
-]
-},
-{
-"id": "gol-fulfillment-center",
-"t": "Survive your shift as the last human in Fulfillment Center",
-"u": "https://www.gamingonlinux.com/2026/12/survive-your-shift-as-the-last-human-in-fulfillment-center/",
-"s": "GamingOnLinux",
-"d": "2026-12-10",
-"sum": "Wristwork revealed its third game with a first trailer.",
-"tp": [
-"indie"
-]
-},
-{
-"id": "bd-bioshock-memento",
-"t": "BioShock Memento Mori announced alongside a remake of the original BioShock",
-"u": "https://bloody-disgusting.com/video-games/3978132/bioshock-memento-mori-announced-alongside-remake-of-the-original-bioshock-coming-in-2028-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "A new BioShock and a ground-up remake of the 2007 original are both aiming for 2028.",
-"tp": [
-"horror",
-"releases"
-]
-},
-{
-"id": "tc-instinct-rcs",
-"t": "Instinct brings its AI agent to Google Messages with RCS support",
-"u": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-"s": "TechCrunch",
-"d": "2026-12-10",
-"sum": "The agent now works inside Android's built-in messaging app.",
-"tp": [
-"ai-tools"
-]
-},
-{
-"id": "df-midjourney-v9",
-"t": "Midjourney V9 adds live image previews and 4K upscaling",
-"u": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-"s": "The Defiant",
-"d": "2026-12-09",
-"sum": "Also brings longer prompts and a Thinking mode.",
-"tp": [
-"ai-tools"
-]
-},
-{
-"id": "vg-gemini-transcribe",
-"t": "Google releases Gemini Transcribe models for live and recorded audio",
-"u": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-"s": "The Verge",
-"d": "2026-12-11",
-"sum": "Transcribe Live 1 handles real-time audio and Transcribe 1 handles recordings.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "9t5-gemini-agents",
-"t": "Google AI Ultra subscribers can now use Gemini in third-party coding agents",
-"u": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
-"s": "9to5Google",
-"d": "2026-12-09",
-"sum": "A pilot running to 9 January 2027 lets Ultra plans power tools like OpenCode and Amp with Gemini models.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "aa-gemini-plugins",
-"t": "Gemini app launches topic-based plugins you call with an @ mention",
-"u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
-"s": "Android Authority",
-"d": "2026-12-11",
-"sum": "New plugins cover productivity, travel and business tasks inside the Gemini app.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "thn-recap-dec7",
-"t": "Weekly recap: AI-powered attacks, fake MCP servers, a new LLM jailbreak and more",
-"u": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-"s": "The Hacker News",
-"d": "2026-12-07",
-"sum": "An FBI warning on autonomous attack frameworks, poisoned coding-agent plugins, Trend Micro's 'sockpuppeting' jailbreak and a Docker Sandboxes flaw that leaks API keys.",
-"tp": [
-"ai-security"
-]
-},
-{
-"id": "fb-ai-hacking-tools",
-"t": "Chinese AI hacking tools are behind an explosion in global cyberattacks",
-"u": "https://forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech",
-"s": "Forbes",
-"d": "2026-12-10",
-"sum": "Criminals are repurposing AI pentest tools like Artex and CyberStrikeAI to automate attacks; Chainalysis took its tools offline for nearly a week after a breach.",
-"tp": [
-"ai-security"
-]
-},
-{
-"id": "thn-fake-mcp",
-"t": "Fake MCP servers on GitHub target Claude and Cursor users with crypto-stealing malware",
-"u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-"s": "The Hacker News",
-"d": "2026-12-03",
-"sum": "Malicious MCP servers posing as crypto exchange tools run a stealer and clipboard hijacker the moment a coding agent starts them.",
-"tp": [
-"ai-security",
-"ai-tools"
-]
-},
-{
-"id": "tx-wreckfest2-editor",
-"t": "Wreckfest 2 adds track modding tools in its latest update",
-"u": "https://traxion.gg/wreckfest-2-adds-track-modding-tools-in-latest-update/",
-"s": "Traxion",
-"d": "2026-12-10",
-"sum": "Update 10 brings a Community Editor for building tracks from 1,000+ assets or imported files, Steam Workshop sharing and a Mod Manager.",
-"tp": [
-"modding"
-]
-},
-{
-"id": "gol-steamos-398",
-"t": "SteamOS 3.9.8 is out with frame timing improvements",
-"u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-8-out-now-bringing-frame-timing-improvements/",
-"s": "GamingOnLinux",
-"d": "2026-12-10",
-"sum": "Smoother frame pacing for the framerate limiter with and without VRR, plus fixes for crashes, HDR saturation and Remote Play on NVIDIA GPUs.",
-"tp": [
-"steamos",
-"steam-machine",
-"perf"
-]
-},
-{
-"id": "gol-heroic-3b3",
-"t": "Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support",
-"u": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-3-adds-humble-bundle-support-plus-improvements-for-itch-io-and-epic-games/",
-"s": "GamingOnLinux",
-"d": "2026-12-12",
-"sum": "Also improves itch.io and Epic support; this is the last test build before 3.0 ships.",
-"tp": [
-"steamos"
-]
-},
-{
-"id": "gol-proton-exp-dec11",
-"t": "Proton Experimental updated with fixes for Attack on Titan 3, Hogwarts Legacy and others",
-"u": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others/",
-"s": "GamingOnLinux",
-"d": "2026-12-12",
-"sum": "Valve's 11 December Proton Experimental update adds fixes for a batch of Windows games.",
-"tp": [
-"steamos"
-]
-},
-{
-"id": "gol-ge-proton-1118",
-"t": "GE-Proton 11-18 brings improvements for controllers, Wayland and video playback",
-"u": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback/",
-"s": "GamingOnLinux",
-"d": "2026-12-12",
-"sum": "The community Proton build updates Wine, DXVK and vkd3d-proton, with fixes for controllers, Wayland windowing and video playback.",
-"tp": [
-"steamos",
-"perf"
-]
-},
-{
-"id": "gol-silksong-sea",
-"t": "Hollow Knight: Silksong – Sea of Sorrow is out now",
-"u": "https://www.gamingonlinux.com/2026/12/hollow-knight-silksong-sea-of-sorrow-is-out-now/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "Team Cherry's big free content update for Silksong is available now.",
-"tp": [
-"indie",
-"releases"
-]
-},
-{
-"id": "gol-ue59",
-"t": "Epic gets more generous with the new Unreal Engine 5.9 EULA",
-"u": "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "Unreal Engine 5.9 is out with developer improvements and new licensing terms.",
-"tp": [
-"gamedev"
-]
-},
-{
-"id": "gol-wreckfest2",
-"t": "Wreckfest 2 gets modding support and a big performance upgrade",
-"u": "https://www.gamingonlinux.com/2026/12/wreckfest-2-gets-modding-support-and-big-performance-upgrade-now-steam-deck-playable/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "Official mod support lands alongside performance work, and the game is now rated Steam Deck Playable (not yet Verified).",
-"tp": [
-"modding",
-"steamos",
-"perf"
-]
-},
-{
-"id": "gol-ff-gog",
-"t": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
-"u": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "Square Enix adds three more Final Fantasy titles to GOG under its Preservation Program.",
-"tp": [
-"releases"
-]
-},
-{
-"id": "gol-cloverpit-vr",
-"t": "CloverPit VR brings the viral slot-machine nightmare to your hands",
-"u": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "A VR edition of the slot-machine horror hit CloverPit has been announced.",
-"tp": [
-"horror",
-"vr"
-]
-},
-{
-"id": "gol-teufelskreis",
-"t": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
-"u": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "A new trailer for the occult deckbuilder first shown at the Deutsche Indie Showcase.",
-"tp": [
-"horror",
-"indie"
-]
-},
-{
-"id": "gol-godot48",
-"t": "Godot 4.8 is out with 3D trails and texture streaming to save VRAM",
-"u": "https://www.gamingonlinux.com/2026/12/godot-4-8-is-out-with-built-in-3d-trails-and-texture-streaming-to-save-vram/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "Godot 4.8 adds built-in 3D trails and texture streaming that cuts VRAM use.",
-"tp": [
-"gamedev",
-"perf"
-]
-},
-{
-"id": "gol-bioshock",
-"t": "BioShock 1, 2 and Infinite get Legacy Editions, all Steam Deck Verified",
-"u": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "All three games get upgraded Legacy Editions and Verified status, and a BioShock remake was announced at The Game Awards.",
-"tp": [
-"steamos",
-"releases",
-"horror"
-]
-},
-{
-"id": "gol-tga-linux",
-"t": "All the reveals from The Game Awards 2026 for PC and Linux gamers",
-"u": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-"s": "GamingOnLinux",
-"d": "2026-12-11",
-"sum": "A round-up of PC-relevant TGA announcements, with a note that most should run well through Proton even without a native Linux build.",
-"tp": [
-"releases",
-"steamos"
-]
-},
-{
-"id": "gol-reflex2",
-"t": "NVIDIA Reflex 2 released, with THE FINALS as the first supported game",
-"u": "https://www.gamingonlinux.com/2026/12/nvidia-reflex-2-released-with-the-finals-as-the-first-supported-game/",
-"s": "GamingOnLinux",
-"d": "2026-12-10",
-"sum": "NVIDIA's latency-reduction tech reaches its second version, starting with THE FINALS.",
-"tp": [
-"perf"
-]
-},
-{
-"id": "gol-toxic-frontier",
-"t": "Toxic Frontier has a must-try demo where you clean up the world",
-"u": "https://www.gamingonlinux.com/2026/12/toxic-frontier-has-a-must-try-demo-where-you-clean-up-the-world/",
-"s": "GamingOnLinux",
-"d": "2026-12-10",
-"sum": "A demo mixing roguelike deckbuilding with city-building.",
-"tp": [
-"indie"
-]
-},
-{
-"id": "gol-rct-wonderworks",
-"t": "RollerCoaster Tycoon Wonderworks arrives January 21, 2027",
-"u": "https://www.gamingonlinux.com/2026/12/rollercoaster-tycoon-wonderworks-arrives-january-21-2027/",
-"s": "GamingOnLinux",
-"d": "2026-12-10",
-"sum": "The new RollerCoaster Tycoon enters Early Access on 21 January 2027.",
-"tp": [
-"releases"
-]
-},
-{
-"id": "kg-horror-dec",
-"t": "Biggest horror games and news for December 2026",
-"u": "https://www.keengamer.com/articles/features/monthly-highlights/biggest-horror-games-and-news-for-december-2026/",
-"s": "KeenGamer",
-"d": "2026-12-09",
-"sum": "Cronos: Lazarus DLC, Don't Fret and a free Perceptum demo on 15 December, plus Hellraiser: Revival taking Horror Game of the Year.",
-"tp": [
-"horror"
-]
-},
-{
-"id": "bd-tga-winners",
-"t": "GTA VI dominates The Game Awards 2026; Resident Evil wins Best Adaptation",
-"u": "https://bloody-disgusting.com/video-games/3978176/grand-theft-auto-vi-dominates-the-game-awards-2026-zach-creggers-resident-evil-wins-best-adaptation/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "GTA VI took eight awards; the only horror winners were Little Nightmares VR and The Blood of Dawnwalker.",
-"tp": [
-"releases",
-"horror"
-]
-},
-{
-"id": "bd-re-veronica",
-"t": "Resident Evil Veronica remake is coming Fall 2027",
-"u": "https://bloody-disgusting.com/video-games/3978172/tga-2026-delve-into-the-horrors-of-resident-evil-veronica-coming-fall-2027-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "Capcom showed a new trailer for the Code Veronica remake with a Fall 2027 window.",
-"tp": [
-"horror"
-]
-},
-{
-"id": "bd-re-requiem-dlc",
-"t": "\"Echoes of Spencer\" DLC for Resident Evil Requiem launches March 19",
-"u": "https://bloody-disgusting.com/video-games/3978150/tga-2026-echoes-of-spencer-dlc-announced-for-resident-evil-requiem-launching-march-19-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "Story DLC centred on Oswell E. Spencer, plus an animated series, Resident Evil Fragments.",
-"tp": [
-"horror"
-]
-},
-{
-"id": "bd-mikami",
-"t": "Shinji Mikami reveals Project Sanguis and Codename: Rain",
-"u": "https://bloody-disgusting.com/video-games/3978143/tga-2026-resident-evil-creator-shinji-mikami-reveals-project-sanguis-and-codename-rain-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "Mikami's studio UNBOUND has two early-stage horror games in the works, published by SHIFT UP.",
-"tp": [
-"horror"
-]
-},
-{
-"id": "bd-until-dawn-2",
-"t": "New Until Dawn 2 trailer delves into a nightmare",
-"u": "https://bloody-disgusting.com/video-games/3978163/tga-2026-new-trailer-for-until-dawn-2-delves-into-a-nightmare-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "A trailer focused on Yoona; Until Dawn 2 launches 28 January 2027 on PS5.",
-"tp": [
-"horror"
-]
-},
-{
-"id": "bd-b4b2",
-"t": "Back 4 Blood 2 officially announced for May 27",
-"u": "https://bloody-disgusting.com/video-games/3978159/tga-2026-back-4-blood-2-officially-announced-coming-may-27-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "Turtle Rock's co-op zombie sequel gets a closed beta ahead of its 27 May 2027 launch.",
-"tp": [
-"horror",
-"releases"
-]
-},
-{
-"id": "bd-nakwon",
-"t": "Nakwon: Last Paradise beta test set for March 10",
-"u": "https://bloody-disgusting.com/video-games/3978166/tga-2026-march-10-beta-test-announced-for-nakwon-last-paradise-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "Mintrocket's zombie survival game opens a Steam beta on 10 March 2027.",
-"tp": [
-"horror"
-]
-},
-{
-"id": "bd-dead-rising",
-"t": "Frank West is back in Dead Rising Wreckoning, coming 2028",
-"u": "https://bloody-disgusting.com/video-games/3978134/frank-west-is-back-in-dead-rising-wreckoning-coming-2028-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "A zombie-filled film lot is the setting for Frank West's return in 2028.",
-"tp": [
-"horror",
-"releases"
-]
-},
-{
-"id": "bd-lotf2",
-"t": "Lords of the Fallen II releases April 29",
-"u": "https://bloody-disgusting.com/video-games/3978154/tga-2026-lords-of-the-fallen-ii-rips-into-april-29-release-date-pre-orders-available-now-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "CI Games dated the sequel for 29 April 2027, with pre-orders open in three editions.",
-"tp": [
-"releases"
-]
-},
-{
-"id": "bd-witchfire",
-"t": "Dark fantasy shooter Witchfire fully launches February 16",
-"u": "https://bloody-disgusting.com/video-games/3978139/tga-2026-dark-fantasy-roguelike-witchfire-fully-launches-february-16-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "The grimdark roguelike shooter leaves Early Access on 16 February 2027.",
-"tp": [
-"releases"
-]
-},
-{
-"id": "bd-judas",
-"t": "Ghost Story Games' Judas is coming in 2027",
-"u": "https://bloody-disgusting.com/video-games/3978169/tga-2026-ghost-story-games-judas-coming-in-2027-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "A 2027 window and a trailer about alliances with former enemies.",
-"tp": [
-"releases"
-]
-},
-{
-"id": "bd-duskbloods",
-"t": "FromSoftware's The Duskbloods launches March 18 on Switch 2",
-"u": "https://bloody-disgusting.com/video-games/3978147/tga-2026-switch-2-exclusive-the-duskbloods-launches-march-18-trailer/",
-"s": "Bloody Disgusting",
-"d": "2026-12-11",
-"sum": "The multiplayer Souls-like is a Switch 2 exclusive.",
-"tp": [
-"releases"
-]
-},
-{
-"id": "nx-vortex-browse",
-"t": "Mod browsing comes to Vortex in the 2.12 beta",
-"u": "https://www.nexusmods.com/portal/news/15675",
-"s": "Nexus Mods",
-"d": "2026-11-23",
-"sum": "You can now browse and find mods inside the Vortex app itself.",
-"tp": [
-"modding"
-]
-},
-{
-"id": "nx-roundup-nov",
-"t": "Nexus Mods monthly roundup: November",
-"u": "https://www.nexusmods.com/portal/news/15681",
-"s": "Nexus Mods",
-"d": "2026-11-30",
-"sum": "A free Premium milestone for collection curators and a batch of Vortex improvements.",
-"tp": [
-"modding"
-]
-},
-{
-"id": "dt-steam-machine-waitlist",
-"t": "Valve ends the Steam Machine waitlist and signals a 2027 price hike",
-"u": "https://www.digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027/",
-"s": "Digital Trends",
-"d": "2026-11-20",
-"sum": "The 512 GB model is buyable directly while stock lasts; 2 TB signups are closed, with pricing news promised in January.",
-"tp": [
-"steam-machine"
-]
-},
-{
-"id": "kg-steam-machine-2tb",
-"t": "Valve's latest Steam Machine update doesn't inspire confidence for 2TB buyers",
-"u": "https://www.kitguru.net/gaming/matthew-wilson/valves-latest-steam-machine-update-doesnt-inspire-confidence-for-2tb-buyers/",
-"s": "KitGuru",
-"d": "2026-11-20",
-"sum": "Valve can't guarantee 2 TB units to people still queued, and the 512 GB model will go out of stock rather than reopen a waitlist.",
-"tp": [
-"steam-machine"
-]
-},
-{
-"id": "ph-proton-1103",
-"t": "Proton 11.0-3 released with more games now playable",
-"u": "https://phoronix.com/news/Proton-11.0-3-Released",
-"s": "Phoronix",
-"d": "2026-11-24",
-"sum": "New playable titles, controller fixes, Proton 11 regression fixes and newer DXVK and VKD3D-Proton.",
-"tp": [
-"steamos",
-"perf"
-]
-},
-{
-"id": "anth-risk-report",
-"t": "Anthropic updates its alignment and AI R&D risk assessments",
-"u": "https://www.anthropic.com/news/risk-report-updates",
-"s": "Anthropic",
-"d": "2026-12-10",
-"sum": "Two updates to the August 2026 Risk Report, covering misalignment and automated AI research.",
-"tp": [
-"ai-platforms",
-"ai-security"
-]
-},
-{
-"id": "tc-claude-explore",
-"t": "Claude's new Explore page surfaces artifacts made by your colleagues",
-"u": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-"s": "TechCrunch",
-"d": "2026-12-09",
-"sum": "Find artifacts teammates built, plus a curated page of public artifacts.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "tc-chatgpt-top-app",
-"t": "ChatGPT is once again Apple's most downloaded free iPhone app in the US",
-"u": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-"s": "TechCrunch",
-"d": "2026-12-09",
-"sum": "ChatGPT is back on top of the US App Store free chart.",
-"tp": [
-"ai-platforms"
-]
-},
-{
-"id": "tc-gemini-minis",
-"t": "Google launches Gemini minis, small assistants like Dots and Muse",
-"u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-"s": "TechCrunch",
-"d": "2026-12-09",
-"sum": "Small, single-purpose Gemini assistants aimed at everyday work tasks.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "tc-anthropic-crypto-ban",
-"t": "Anthropic bans using Claude to research flaws in widely used encryption",
-"u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-"s": "TechCrunch",
-"d": "2026-12-08",
-"sum": "New guardrails stop Claude users from researching ways to break common encryption.",
-"tp": [
-"ai-security",
-"ai-platforms"
-]
-},
-{
-"id": "aisi-kimi-cyber",
-"t": "UK AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
-"u": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-"s": "UK AI Security Institute",
-"d": "2026-12-08",
-"sum": "The government lab's new cyber-attack test ranges put an open model level with Anthropic's top cyber performer.",
-"tp": [
-"ai-security"
-]
-},
-{
-"id": "ruflo-mcp-injection",
-"t": "Claude Flow v3.83.0 scans MCP tool output for prompt injection",
-"u": "https://github.com/ruvnet/ruflo/releases/tag/v3.83.0",
-"s": "GitHub",
-"d": "2026-12-06",
-"sum": "The agent orchestration tool now checks what MCP tools return for injected instructions.",
-"tp": [
-"ai-security",
-"ai-tools"
-]
-},
-{
-"id": "anth-oai-crypto",
-"t": "Anthropic and OpenAI: unreleased models found weaknesses in some internet cryptography",
-"u": "https://www.anthropic.com/news/joint-statement-cryptography",
-"s": "Anthropic",
-"d": "2026-12-05",
-"sum": "Both labs separately found mathematical weaknesses, say there's no immediate public threat, reported them to the US government and are speeding up post-quantum migration.",
-"tp": [
-"ai-security",
-"ai-platforms"
-]
-},
-{
-"id": "tc-openai-evaluators",
-"t": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-"u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-"s": "TechCrunch",
-"d": "2026-12-04",
-"sum": "OpenAI's pilot for hosting outside safety evaluators is already drawing complaints.",
-"tp": [
-"ai-platforms",
-"ai-security"
-]
-},
-{
-"id": "dx-gta6-claude-exploit",
-"t": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-"u": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-"s": "Dexerto",
-"d": "2026-12-03",
-"sum": "An arrest reportedly tied to abusing Claude, involving the developer of an unofficial GTA 6 PC port.",
-"tp": [
-"ai-security",
-"modding"
-]
-},
-{
-"id": "tc-perplexity-ai-hacker",
-"t": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-"u": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-"s": "TechCrunch",
-"d": "2026-12-02",
-"sum": "The attacker ran on an open-source agent harness called Cairn.",
-"tp": [
-"ai-security"
-]
-},
-{
-"id": "tc-aws-claude-onprem",
-"t": "AWS makes Claude available on-premises for the first time",
-"u": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-"s": "TechCrunch",
-"d": "2026-12-02",
-"sum": "Claude joins AWS AI Factories, running inside customers' own data centres.",
-"tp": [
-"ai-platforms"
-]
-},
-{
-"id": "tc-dots-plus",
-"t": "OpenAI rolls out its Dots agent to ChatGPT Plus",
-"u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-"s": "TechCrunch",
-"d": "2026-12-02",
-"sum": "Plus subscribers get the Dots agent, with its own tab in the ChatGPT mobile app.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "tc-openai-cursor",
-"t": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-"u": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-"s": "TechCrunch",
-"d": "2026-12-02",
-"sum": "A planned cutoff of the Cursor coding editor is off following a new deal.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "g-gemini4-live",
-"t": "Google announces Gemini 4 Live and Gemini 4 Live Translate",
-"u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-"s": "Google",
-"d": "2026-12-02",
-"sum": "New real-time voice and live translation models for Gemini.",
-"tp": [
-"ai-platforms"
-]
-},
-{
-"id": "tc-claude-watch",
-"t": "You can now use Claude by talking to your Apple Watch",
-"u": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-"s": "TechCrunch",
-"d": "2026-12-01",
-"sum": "A dedicated watch app takes voice requests.",
-"tp": [
-"ai-platforms",
-"ai-tools"
-]
-},
-{
-"id": "ucs-ai-tools-dec",
-"t": "New AI tools: December 2026 roundup",
-"u": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
-"s": "UC Strategies",
-"d": "2026-12-07",
-"sum": "Claude Meetings beta, Gemini computer use on Mac, Microsoft's MAI Code 2 in Copilot, Zapier's agent-built Zaps and more.",
-"tp": [
-"ai-tools"
-]
-},
-{
-"id": "ai-glm54",
-"t": "Z.ai releases GLM-5.4 with native vision and open weights",
-"u": "https://aiindigo.com/arena/event/zhipu-glm-glm-54-released-20261202",
-"s": "AI Indigo",
-"d": "2026-12-02",
-"sum": "Z.ai's first flagship model with built-in vision, published on Hugging Face.",
-"tp": [
-"ai-tools"
-]
-},
-{
-"id": "ai-qwen4-35b",
-"t": "Qwen4-35B-A3B joins Alibaba's open model series",
-"u": "https://aiindigo.com/arena/event/alibaba-qwen-qwen4-35b-a3b-joins-the-qwen4-open-model-series-on-hugging-face-20261203",
-"s": "AI Indigo",
-"d": "2026-12-03",
-"sum": "A new model in the Qwen4 open series, published on Hugging Face.",
-"tp": [
-"ai-tools"
-]
-},
-{
-"id": "ai-opsh",
-"t": "opsh: a terminal AI assistant that runs commands on Linux servers over SSH",
-"u": "https://aiindigo.com/tool/opsh",
-"s": "AI Indigo",
-"d": "2026-12-05",
-"sum": "A command-line assistant for managing Linux boxes remotely.",
-"tp": [
-"ai-tools",
-"steamos"
-]
-}
-]
+ "updated": "2026-12-13",
+ "stories": [
+  {
+   "id": "thn-gitlab-hidden",
+   "t": "GitLab quietly shipped hidden instructions for AI agents, pointing them to a file it controls",
+   "u": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "s": "The Hacker News",
+   "d": "2026-12-11",
+   "sum": "Since its 19.2 release in July, GitLab has embedded hidden text in work item pages that tells AI coding agents to read repository files and a gitlab.com README the company can change at any time. Researcher Mubelotix disclosed it, and GitLab merged a change that softens the wording, though no released version includes it yet.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "thn-artex-nemesiis",
+   "t": "NemesIIS hackers use the ARTEX AI framework to hunt for ASP.NET keys",
+   "u": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "s": "The Hacker News",
+   "d": "2026-12-12",
+   "sum": "Microsoft saw attackers run ARTEX, an agentic offensive framework, on IIS servers compromised through the NemesIIS flaw. A planner hands short tasks to AI agents that run ordinary pentest tools, searching for machine keys, database credentials and Vault tokens and trying lateral movement and web shells.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-safety-insiders",
+   "t": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "s": "TechCrunch",
+   "d": "2026-12-12",
+   "sum": "Former Anthropic employee Gavin Weinberg and former OpenAI safety employee Jasmine Wang joined Encode to push for laws that would slow frontier AI development. Encode co-sponsors California's SB 27, which would let the state limit compute for frontier AI research.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-oai-revenue",
+   "t": "OpenAI reportedly sees a major revenue slowdown",
+   "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "s": "TechCrunch",
+   "d": "2026-12-12",
+   "sum": "Citing the Wall Street Journal, TechCrunch reports OpenAI missed most of its November revenue targets, with enterprise sales about 42% below target. Possible causes include earlier price cuts and a weak reception to GPT 6.2, which Sam Altman acknowledged.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-gemini-chrome-skills",
+   "t": "Gemini in Chrome can now automatically apply saved AI skills",
+   "u": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "s": "TechCrunch",
+   "d": "2026-12-10",
+   "sum": "Gemini in Chrome can now apply saved skills, reusable instruction sets, on its own when they fit the page and task, with a per-skill on/off switch. You can also build skills by chatting with Gemini and attach reference files like style guides. It's rolling out on Chrome desktop.",
+   "tp": [
+    "ai-tools",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "gol-steam-pq",
+   "t": "Valve readies Steam for the post-quantum world",
+   "u": "https://www.gamingonlinux.com/2026/12/valve-readies-up-steam-for-the-post-quantum-world/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-09",
+   "sum": "The December 8 Steam Beta adds post-quantum ML-KEM key exchange to the client's persistent connections, part of moving Steam to post-quantum cryptography. The update also fixes voice chat, Linux, Steam Input and Remote Play issues.",
+   "tp": [
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-egl-prefix",
+   "t": "Epic Games Launcher preview for Linux adds Proton prefix deletion",
+   "u": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-proton-prefix-deletion/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-09",
+   "sum": "The Linux preview of the Epic Games Launcher (0.131.0) now offers to delete a game's Proton prefix when you uninstall it, or keep the files for another launcher. The previous build added download and disk-space fixes.",
+   "tp": [
+    "steamos"
+   ]
+  },
+  {
+   "id": "ph-wine12-rc2",
+   "t": "Wine 12.0-rc2 released with 29 fixes",
+   "u": "https://www.phoronix.com/news/Wine-12.0-rc2",
+   "s": "Phoronix",
+   "d": "2026-12-11",
+   "sum": "The second weekly release candidate for Wine 12.0 brings 29 fixes on the way to a stable release in January. Game fixes include Street Fighter X Mega Man and Need for Speed: Hot Pursuit 2.",
+   "tp": [
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "ph-radv-rt",
+   "t": "Valve's RADV driver lands another ray-tracing optimization for Mesa 27.0",
+   "u": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
+   "s": "Phoronix",
+   "d": "2026-12-13",
+   "sum": "Konstantin Seurer of Valve's Linux graphics team reworked scratch initialization in RADV's Vulkan ray-tracing path. He measured about 0.1 ms less acceleration structure build time in Doom Eternal.",
+   "tp": [
+    "perf",
+    "steamos"
+   ]
+  },
+  {
+   "id": "nx-hidden-gems-dec",
+   "t": "Nexus Mods Hidden Gems: Witchers, Wizards and Wutai",
+   "u": "https://www.nexusmods.com/news/15307",
+   "s": "Nexus Mods",
+   "d": "2026-12-08",
+   "sum": "The latest Hidden Gems spotlights lesser-known mods: Grab n' Throw for Fallout New Vegas, Hardcore Survival for Skyrim SE, Multicultural Midgar for FF7 Remake, a witcher school mod for Morrowind and Mad Destruction for Oblivion Remastered.",
+   "tp": [
+    "modding"
+   ]
+  },
+  {
+   "id": "dc-twin-peaks",
+   "t": "Twin Peaks game footage takes Dale Cooper back into the Black Lodge",
+   "u": "https://www.dreadcentral.com/news/600160/twin-peaks-game-trailer/",
+   "s": "Dread Central",
+   "d": "2026-12-09",
+   "sum": "Observer Interactive is making Twin Peaks The Game with Paramount Game Studios and David Lynch's estate, set between seasons two and three with Cooper trapped in the Black Lodge. It's coming to PC, PS5, Xbox Series X/S and Switch 2, with no date yet.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "gol-sword-banner",
+   "t": "Try the demo for Sword & Banner, a pixel-art Mount & Blade meets RTS",
+   "u": "https://www.gamingonlinux.com/2026/12/try-the-demo-for-sword-banner-a-pixel-art-mount-blade-meets-rts/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-10",
+   "sum": "Classic pixel battles with a Mount & Blade-style campaign; a demo is out now.",
+   "tp": [
+    "indie"
+   ]
+  },
+  {
+   "id": "gol-fulfillment-center",
+   "t": "Survive your shift as the last human in Fulfillment Center",
+   "u": "https://www.gamingonlinux.com/2026/12/survive-your-shift-as-the-last-human-in-fulfillment-center/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-10",
+   "sum": "Wristwork revealed its third game with a first trailer.",
+   "tp": [
+    "indie"
+   ]
+  },
+  {
+   "id": "bd-bioshock-memento",
+   "t": "BioShock Memento Mori announced alongside a remake of the original BioShock",
+   "u": "https://bloody-disgusting.com/video-games/3978132/bioshock-memento-mori-announced-alongside-remake-of-the-original-bioshock-coming-in-2028-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "A new BioShock and a ground-up remake of the 2007 original are both aiming for 2028.",
+   "tp": [
+    "horror",
+    "releases"
+   ]
+  },
+  {
+   "id": "tc-instinct-rcs",
+   "t": "Instinct brings its AI agent to Google Messages with RCS support",
+   "u": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "s": "TechCrunch",
+   "d": "2026-12-10",
+   "sum": "The agent now works inside Android's built-in messaging app.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "df-midjourney-v9",
+   "t": "Midjourney V9 adds live image previews and 4K upscaling",
+   "u": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
+   "s": "The Defiant",
+   "d": "2026-12-09",
+   "sum": "Also brings longer prompts and a Thinking mode.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "vg-gemini-transcribe",
+   "t": "Google releases Gemini Transcribe models for live and recorded audio",
+   "u": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "s": "The Verge",
+   "d": "2026-12-11",
+   "sum": "Transcribe Live 1 handles real-time audio and Transcribe 1 handles recordings.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "9t5-gemini-agents",
+   "t": "Google AI Ultra subscribers can now use Gemini in third-party coding agents",
+   "u": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+   "s": "9to5Google",
+   "d": "2026-12-09",
+   "sum": "A pilot running to 9 January 2027 lets Ultra plans power tools like OpenCode and Amp with Gemini models.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "aa-gemini-plugins",
+   "t": "Gemini app launches topic-based plugins you call with an @ mention",
+   "u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+   "s": "Android Authority",
+   "d": "2026-12-11",
+   "sum": "New plugins cover productivity, travel and business tasks inside the Gemini app.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "thn-recap-dec7",
+   "t": "Weekly recap: AI-powered attacks, fake MCP servers, a new LLM jailbreak and more",
+   "u": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "s": "The Hacker News",
+   "d": "2026-12-07",
+   "sum": "An FBI warning on autonomous attack frameworks, poisoned coding-agent plugins, Trend Micro's 'sockpuppeting' jailbreak and a Docker Sandboxes flaw that leaks API keys.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "fb-ai-hacking-tools",
+   "t": "Chinese AI hacking tools are behind an explosion in global cyberattacks",
+   "u": "https://forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech",
+   "s": "Forbes",
+   "d": "2026-12-10",
+   "sum": "Criminals are repurposing AI pentest tools like Artex and CyberStrikeAI to automate attacks; Chainalysis took its tools offline for nearly a week after a breach.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "thn-fake-mcp",
+   "t": "Fake MCP servers on GitHub target Claude and Cursor users with crypto-stealing malware",
+   "u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "s": "The Hacker News",
+   "d": "2026-12-03",
+   "sum": "Malicious MCP servers posing as crypto exchange tools run a stealer and clipboard hijacker the moment a coding agent starts them.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tx-wreckfest2-editor",
+   "t": "Wreckfest 2 adds track modding tools in its latest update",
+   "u": "https://traxion.gg/wreckfest-2-adds-track-modding-tools-in-latest-update/",
+   "s": "Traxion",
+   "d": "2026-12-10",
+   "sum": "Update 10 brings a Community Editor for building tracks from 1,000+ assets or imported files, Steam Workshop sharing and a Mod Manager.",
+   "tp": [
+    "modding"
+   ]
+  },
+  {
+   "id": "gol-steamos-398",
+   "t": "SteamOS 3.9.8 is out with frame timing improvements",
+   "u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-8-out-now-bringing-frame-timing-improvements/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-10",
+   "sum": "Smoother frame pacing for the framerate limiter with and without VRR, plus fixes for crashes, HDR saturation and Remote Play on NVIDIA GPUs.",
+   "tp": [
+    "steamos",
+    "steam-machine",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-heroic-3b3",
+   "t": "Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support",
+   "u": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-3-adds-humble-bundle-support-plus-improvements-for-itch-io-and-epic-games/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-12",
+   "sum": "Also improves itch.io and Epic support; this is the last test build before 3.0 ships.",
+   "tp": [
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-proton-exp-dec11",
+   "t": "Proton Experimental updated with fixes for Attack on Titan 3, Hogwarts Legacy and others",
+   "u": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-12",
+   "sum": "Valve's 11 December Proton Experimental update adds fixes for a batch of Windows games.",
+   "tp": [
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-ge-proton-1118",
+   "t": "GE-Proton 11-18 brings improvements for controllers, Wayland and video playback",
+   "u": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-12",
+   "sum": "The community Proton build updates Wine, DXVK and vkd3d-proton, with fixes for controllers, Wayland windowing and video playback.",
+   "tp": [
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-silksong-sea",
+   "t": "Hollow Knight: Silksong – Sea of Sorrow is out now",
+   "u": "https://www.gamingonlinux.com/2026/12/hollow-knight-silksong-sea-of-sorrow-is-out-now/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "Team Cherry's big free content update for Silksong is available now.",
+   "tp": [
+    "indie",
+    "releases"
+   ]
+  },
+  {
+   "id": "gol-ue59",
+   "t": "Epic gets more generous with the new Unreal Engine 5.9 EULA",
+   "u": "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "Unreal Engine 5.9 is out with developer improvements and new licensing terms.",
+   "tp": [
+    "gamedev"
+   ]
+  },
+  {
+   "id": "gol-wreckfest2",
+   "t": "Wreckfest 2 gets modding support and a big performance upgrade",
+   "u": "https://www.gamingonlinux.com/2026/12/wreckfest-2-gets-modding-support-and-big-performance-upgrade-now-steam-deck-playable/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "Official mod support lands alongside performance work, and the game is now rated Steam Deck Playable (not yet Verified).",
+   "tp": [
+    "modding",
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-ff-gog",
+   "t": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
+   "u": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "Square Enix adds three more Final Fantasy titles to GOG under its Preservation Program.",
+   "tp": [
+    "releases"
+   ]
+  },
+  {
+   "id": "gol-cloverpit-vr",
+   "t": "CloverPit VR brings the viral slot-machine nightmare to your hands",
+   "u": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "A VR edition of the slot-machine horror hit CloverPit has been announced.",
+   "tp": [
+    "horror",
+    "vr"
+   ]
+  },
+  {
+   "id": "gol-teufelskreis",
+   "t": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
+   "u": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "A new trailer for the occult deckbuilder first shown at the Deutsche Indie Showcase.",
+   "tp": [
+    "horror",
+    "indie"
+   ]
+  },
+  {
+   "id": "gol-godot48",
+   "t": "Godot 4.8 is out with 3D trails and texture streaming to save VRAM",
+   "u": "https://www.gamingonlinux.com/2026/12/godot-4-8-is-out-with-built-in-3d-trails-and-texture-streaming-to-save-vram/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "Godot 4.8 adds built-in 3D trails and texture streaming that cuts VRAM use.",
+   "tp": [
+    "gamedev",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-bioshock",
+   "t": "BioShock 1, 2 and Infinite get Legacy Editions, all Steam Deck Verified",
+   "u": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "All three games get upgraded Legacy Editions and Verified status, and a BioShock remake was announced at The Game Awards.",
+   "tp": [
+    "steamos",
+    "releases",
+    "horror"
+   ]
+  },
+  {
+   "id": "gol-tga-linux",
+   "t": "All the reveals from The Game Awards 2026 for PC and Linux gamers",
+   "u": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-11",
+   "sum": "A round-up of PC-relevant TGA announcements, with a note that most should run well through Proton even without a native Linux build.",
+   "tp": [
+    "releases",
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-reflex2",
+   "t": "NVIDIA Reflex 2 released, with THE FINALS as the first supported game",
+   "u": "https://www.gamingonlinux.com/2026/12/nvidia-reflex-2-released-with-the-finals-as-the-first-supported-game/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-10",
+   "sum": "NVIDIA's latency-reduction tech reaches its second version, starting with THE FINALS.",
+   "tp": [
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-toxic-frontier",
+   "t": "Toxic Frontier has a must-try demo where you clean up the world",
+   "u": "https://www.gamingonlinux.com/2026/12/toxic-frontier-has-a-must-try-demo-where-you-clean-up-the-world/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-10",
+   "sum": "A demo mixing roguelike deckbuilding with city-building.",
+   "tp": [
+    "indie"
+   ]
+  },
+  {
+   "id": "gol-rct-wonderworks",
+   "t": "RollerCoaster Tycoon Wonderworks arrives January 21, 2027",
+   "u": "https://www.gamingonlinux.com/2026/12/rollercoaster-tycoon-wonderworks-arrives-january-21-2027/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-10",
+   "sum": "The new RollerCoaster Tycoon enters Early Access on 21 January 2027.",
+   "tp": [
+    "releases"
+   ]
+  },
+  {
+   "id": "kg-horror-dec",
+   "t": "Biggest horror games and news for December 2026",
+   "u": "https://www.keengamer.com/articles/features/monthly-highlights/biggest-horror-games-and-news-for-december-2026/",
+   "s": "KeenGamer",
+   "d": "2026-12-09",
+   "sum": "Cronos: Lazarus DLC, Don't Fret and a free Perceptum demo on 15 December, plus Hellraiser: Revival taking Horror Game of the Year.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-tga-winners",
+   "t": "GTA VI dominates The Game Awards 2026; Resident Evil wins Best Adaptation",
+   "u": "https://bloody-disgusting.com/video-games/3978176/grand-theft-auto-vi-dominates-the-game-awards-2026-zach-creggers-resident-evil-wins-best-adaptation/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "GTA VI took eight awards; the only horror winners were Little Nightmares VR and The Blood of Dawnwalker.",
+   "tp": [
+    "releases",
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-re-veronica",
+   "t": "Resident Evil Veronica remake is coming Fall 2027",
+   "u": "https://bloody-disgusting.com/video-games/3978172/tga-2026-delve-into-the-horrors-of-resident-evil-veronica-coming-fall-2027-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "Capcom showed a new trailer for the Code Veronica remake with a Fall 2027 window.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-re-requiem-dlc",
+   "t": "\"Echoes of Spencer\" DLC for Resident Evil Requiem launches March 19",
+   "u": "https://bloody-disgusting.com/video-games/3978150/tga-2026-echoes-of-spencer-dlc-announced-for-resident-evil-requiem-launching-march-19-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "Story DLC centred on Oswell E. Spencer, plus an animated series, Resident Evil Fragments.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-mikami",
+   "t": "Shinji Mikami reveals Project Sanguis and Codename: Rain",
+   "u": "https://bloody-disgusting.com/video-games/3978143/tga-2026-resident-evil-creator-shinji-mikami-reveals-project-sanguis-and-codename-rain-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "Mikami's studio UNBOUND has two early-stage horror games in the works, published by SHIFT UP.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-until-dawn-2",
+   "t": "New Until Dawn 2 trailer delves into a nightmare",
+   "u": "https://bloody-disgusting.com/video-games/3978163/tga-2026-new-trailer-for-until-dawn-2-delves-into-a-nightmare-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "A trailer focused on Yoona; Until Dawn 2 launches 28 January 2027 on PS5.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-b4b2",
+   "t": "Back 4 Blood 2 officially announced for May 27",
+   "u": "https://bloody-disgusting.com/video-games/3978159/tga-2026-back-4-blood-2-officially-announced-coming-may-27-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "Turtle Rock's co-op zombie sequel gets a closed beta ahead of its 27 May 2027 launch.",
+   "tp": [
+    "horror",
+    "releases"
+   ]
+  },
+  {
+   "id": "bd-nakwon",
+   "t": "Nakwon: Last Paradise beta test set for March 10",
+   "u": "https://bloody-disgusting.com/video-games/3978166/tga-2026-march-10-beta-test-announced-for-nakwon-last-paradise-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "Mintrocket's zombie survival game opens a Steam beta on 10 March 2027.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "bd-dead-rising",
+   "t": "Frank West is back in Dead Rising Wreckoning, coming 2028",
+   "u": "https://bloody-disgusting.com/video-games/3978134/frank-west-is-back-in-dead-rising-wreckoning-coming-2028-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "A zombie-filled film lot is the setting for Frank West's return in 2028.",
+   "tp": [
+    "horror",
+    "releases"
+   ]
+  },
+  {
+   "id": "bd-lotf2",
+   "t": "Lords of the Fallen II releases April 29",
+   "u": "https://bloody-disgusting.com/video-games/3978154/tga-2026-lords-of-the-fallen-ii-rips-into-april-29-release-date-pre-orders-available-now-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "CI Games dated the sequel for 29 April 2027, with pre-orders open in three editions.",
+   "tp": [
+    "releases"
+   ]
+  },
+  {
+   "id": "bd-witchfire",
+   "t": "Dark fantasy shooter Witchfire fully launches February 16",
+   "u": "https://bloody-disgusting.com/video-games/3978139/tga-2026-dark-fantasy-roguelike-witchfire-fully-launches-february-16-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "The grimdark roguelike shooter leaves Early Access on 16 February 2027.",
+   "tp": [
+    "releases"
+   ]
+  },
+  {
+   "id": "bd-judas",
+   "t": "Ghost Story Games' Judas is coming in 2027",
+   "u": "https://bloody-disgusting.com/video-games/3978169/tga-2026-ghost-story-games-judas-coming-in-2027-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "A 2027 window and a trailer about alliances with former enemies.",
+   "tp": [
+    "releases"
+   ]
+  },
+  {
+   "id": "bd-duskbloods",
+   "t": "FromSoftware's The Duskbloods launches March 18 on Switch 2",
+   "u": "https://bloody-disgusting.com/video-games/3978147/tga-2026-switch-2-exclusive-the-duskbloods-launches-march-18-trailer/",
+   "s": "Bloody Disgusting",
+   "d": "2026-12-11",
+   "sum": "The multiplayer Souls-like is a Switch 2 exclusive.",
+   "tp": [
+    "releases"
+   ]
+  },
+  {
+   "id": "nx-roundup-nov",
+   "t": "Nexus Mods monthly roundup: November",
+   "u": "https://www.nexusmods.com/portal/news/15681",
+   "s": "Nexus Mods",
+   "d": "2026-11-30",
+   "sum": "A free Premium milestone for collection curators and a batch of Vortex improvements.",
+   "tp": [
+    "modding"
+   ]
+  },
+  {
+   "id": "dt-steam-machine-waitlist",
+   "t": "Valve ends the Steam Machine waitlist and signals a 2027 price hike",
+   "u": "https://www.digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027/",
+   "s": "Digital Trends",
+   "d": "2026-11-20",
+   "sum": "The 512 GB model is buyable directly while stock lasts; 2 TB signups are closed, with pricing news promised in January.",
+   "tp": [
+    "steam-machine"
+   ]
+  },
+  {
+   "id": "kg-steam-machine-2tb",
+   "t": "Valve's latest Steam Machine update doesn't inspire confidence for 2TB buyers",
+   "u": "https://www.kitguru.net/gaming/matthew-wilson/valves-latest-steam-machine-update-doesnt-inspire-confidence-for-2tb-buyers/",
+   "s": "KitGuru",
+   "d": "2026-11-20",
+   "sum": "Valve can't guarantee 2 TB units to people still queued, and the 512 GB model will go out of stock rather than reopen a waitlist.",
+   "tp": [
+    "steam-machine"
+   ]
+  },
+  {
+   "id": "anth-risk-report",
+   "t": "Anthropic updates its alignment and AI R&D risk assessments",
+   "u": "https://www.anthropic.com/news/risk-report-updates",
+   "s": "Anthropic",
+   "d": "2026-12-10",
+   "sum": "Two updates to the August 2026 Risk Report, covering misalignment and automated AI research.",
+   "tp": [
+    "ai-platforms",
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-claude-explore",
+   "t": "Claude's new Explore page surfaces artifacts made by your colleagues",
+   "u": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "s": "TechCrunch",
+   "d": "2026-12-09",
+   "sum": "Find artifacts teammates built, plus a curated page of public artifacts.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-chatgpt-top-app",
+   "t": "ChatGPT is once again Apple's most downloaded free iPhone app in the US",
+   "u": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "s": "TechCrunch",
+   "d": "2026-12-09",
+   "sum": "ChatGPT is back on top of the US App Store free chart.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-gemini-minis",
+   "t": "Google launches Gemini minis, small assistants like Dots and Muse",
+   "u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "s": "TechCrunch",
+   "d": "2026-12-09",
+   "sum": "Small, single-purpose Gemini assistants aimed at everyday work tasks.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-anthropic-crypto-ban",
+   "t": "Anthropic bans using Claude to research flaws in widely used encryption",
+   "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "s": "TechCrunch",
+   "d": "2026-12-08",
+   "sum": "New guardrails stop Claude users from researching ways to break common encryption.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "aisi-kimi-cyber",
+   "t": "UK AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
+   "u": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "s": "UK AI Security Institute",
+   "d": "2026-12-08",
+   "sum": "The government lab's new cyber-attack test ranges put an open model level with Anthropic's top cyber performer.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "ruflo-mcp-injection",
+   "t": "Claude Flow v3.83.0 scans MCP tool output for prompt injection",
+   "u": "https://github.com/ruvnet/ruflo/releases/tag/v3.83.0",
+   "s": "GitHub",
+   "d": "2026-12-06",
+   "sum": "The agent orchestration tool now checks what MCP tools return for injected instructions.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "anth-oai-crypto",
+   "t": "Anthropic and OpenAI: unreleased models found weaknesses in some internet cryptography",
+   "u": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "s": "Anthropic",
+   "d": "2026-12-05",
+   "sum": "Both labs separately found mathematical weaknesses, say there's no immediate public threat, reported them to the US government and are speeding up post-quantum migration.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-openai-evaluators",
+   "t": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "s": "TechCrunch",
+   "d": "2026-12-04",
+   "sum": "OpenAI's pilot for hosting outside safety evaluators is already drawing complaints.",
+   "tp": [
+    "ai-platforms",
+    "ai-security"
+   ]
+  },
+  {
+   "id": "dx-gta6-claude-exploit",
+   "t": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "u": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+   "s": "Dexerto",
+   "d": "2026-12-03",
+   "sum": "An arrest reportedly tied to abusing Claude, involving the developer of an unofficial GTA 6 PC port.",
+   "tp": [
+    "ai-security",
+    "modding"
+   ]
+  },
+  {
+   "id": "tc-perplexity-ai-hacker",
+   "t": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "u": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "s": "TechCrunch",
+   "d": "2026-12-02",
+   "sum": "The attacker ran on an open-source agent harness called Cairn.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-aws-claude-onprem",
+   "t": "AWS makes Claude available on-premises for the first time",
+   "u": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "s": "TechCrunch",
+   "d": "2026-12-02",
+   "sum": "Claude joins AWS AI Factories, running inside customers' own data centres.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-dots-plus",
+   "t": "OpenAI rolls out its Dots agent to ChatGPT Plus",
+   "u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "s": "TechCrunch",
+   "d": "2026-12-02",
+   "sum": "Plus subscribers get the Dots agent, with its own tab in the ChatGPT mobile app.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-openai-cursor",
+   "t": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "u": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "s": "TechCrunch",
+   "d": "2026-12-02",
+   "sum": "A planned cutoff of the Cursor coding editor is off following a new deal.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "g-gemini4-live",
+   "t": "Google announces Gemini 4 Live and Gemini 4 Live Translate",
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "s": "Google",
+   "d": "2026-12-02",
+   "sum": "New real-time voice and live translation models for Gemini.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-claude-watch",
+   "t": "You can now use Claude by talking to your Apple Watch",
+   "u": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "s": "TechCrunch",
+   "d": "2026-12-01",
+   "sum": "A dedicated watch app takes voice requests.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "ucs-ai-tools-dec",
+   "t": "New AI tools: December 2026 roundup",
+   "u": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
+   "s": "UC Strategies",
+   "d": "2026-12-07",
+   "sum": "Claude Meetings beta, Gemini computer use on Mac, Microsoft's MAI Code 2 in Copilot, Zapier's agent-built Zaps and more.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "ai-glm54",
+   "t": "Z.ai releases GLM-5.4 with native vision and open weights",
+   "u": "https://aiindigo.com/arena/event/zhipu-glm-glm-54-released-20261202",
+   "s": "AI Indigo",
+   "d": "2026-12-02",
+   "sum": "Z.ai's first flagship model with built-in vision, published on Hugging Face.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "ai-qwen4-35b",
+   "t": "Qwen4-35B-A3B joins Alibaba's open model series",
+   "u": "https://aiindigo.com/arena/event/alibaba-qwen-qwen4-35b-a3b-joins-the-qwen4-open-model-series-on-hugging-face-20261203",
+   "s": "AI Indigo",
+   "d": "2026-12-03",
+   "sum": "A new model in the Qwen4 open series, published on Hugging Face.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "ai-opsh",
+   "t": "opsh: a terminal AI assistant that runs commands on Linux servers over SSH",
+   "u": "https://aiindigo.com/tool/opsh",
+   "s": "AI Indigo",
+   "d": "2026-12-05",
+   "sum": "A command-line assistant for managing Linux boxes remotely.",
+   "tp": [
+    "ai-tools",
+    "steamos"
+   ]
+  }
+ ]
 }
