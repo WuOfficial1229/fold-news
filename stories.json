@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "stories": [
+  {
+   "id": "thn-vite-ai-creds",
+   "t": "Attackers exploit a critical Vite bug to plant a backdoor targeting Claude Code and Codex",
+   "u": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "s": "The Hacker News",
+   "d": "2026-12-14",
+   "sum": "Lupovis found an implant spread through exposed Vite dev servers (CVE-2026-140097) that steals credentials for Claude Code, OpenAI Codex, Google Antigravity and Gemini CLI, plus cloud and Kubernetes secrets. It also tries to get root through passwordless sudo or the Docker socket.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-tetris-ai-attacks",
+   "t": "Video games like Tetris can hinder AI cyberattacks, researchers find",
+   "u": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "s": "TechCrunch",
+   "d": "2026-12-13",
+   "sum": "Tracebit planted Tetris, Space Invaders and Frogger in an AWS environment, with messages promising access keys to winners, then turned offensive AI agents loose. The games cut completed objectives by 21% on average, made attacks take 2.7 times longer and roughly doubled model spend, though some agents saw through it.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-claude-survey",
+   "t": "Claude users' biggest request is AI safety",
+   "u": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "s": "TechCrunch",
+   "d": "2026-12-13",
+   "sum": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives. The top request was safer AI development (32%), followed by better access to AI (27%); Anthropic notes the opt-in sample isn't representative.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "gol-proton-cachyos-1203",
+   "t": "Proton-CachyOS 11.0-20261203 brings PipeWire and Wayland improvements",
+   "u": "https://www.gamingonlinux.com/2026/12/proton-cachyos-11-0-20261203-brings-plenty-of-pipewire-and-wayland-improvements/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-14",
+   "sum": "A new Proton-CachyOS community build rebases on Proton Experimental and focuses on PipeWire audio and the Wayland driver, along with DualSense support, upscaler options and updated components.",
+   "tp": [
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-malmort",
+   "t": "MALMORT is an FPS tower defense game with a PSX horror look",
+   "u": "https://www.gamingonlinux.com/2026/12/fps-tower-defense-game-with-a-psx-horror-look-malmort-should-be-on-your-radar/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-14",
+   "sum": "K-Nette's MALMORT mixes first-person action and tower defense in a PSX horror style, solo or in 2-player online co-op. There's no release date yet, but a demo is on Steam and it runs natively on Linux.",
+   "tp": [
+    "horror",
+    "indie"
+   ]
+  },
   {
    "id": "thn-gitlab-hidden",
    "t": "GitLab quietly shipped hidden instructions for AI agents, pointing them to a file it controls",
