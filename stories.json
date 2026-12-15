@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "stories": [
+  {
+   "id": "gol-poe2-steam-machine",
+   "t": "Path of Exile 2 1.0 is out and so far it's great on the Steam Machine",
+   "u": "https://www.gamingonlinux.com/2026/12/path-of-exile-2-1-0-is-out-and-so-far-its-great-on-the-steam-machine/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-14",
+   "sum": "In early testing on the Steam Machine, Path of Exile 2 1.0 hasn't dropped below 60 FPS at 2560x1440 with FSR Quality on DirectX 12, and plays well on the Steam Controller. Text and UI scaling on a TV is nearly there, with a few spots that could be bigger.",
+   "tp": [
+    "steam-machine",
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-steamos-3102",
+   "t": "SteamOS 3.9.9 Beta and 3.10.2 Preview bring lots of fixes",
+   "u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-9-beta-and-steamos-3-10-2-preview-bring-lots-of-fixes/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-15",
+   "sum": "3.9.9 Beta fixes a 3.9.8 regression with some Victrix Xbox controllers. The 3.10.2 Preview fixes long Steam Machine shutdown times, Monster Hunter Wilds flicker on RDNA3, an Onimusha: Way of the Sword crash and a mono audio bug, and moves the kernel to 7.3.5.",
+   "tp": [
+    "steamos",
+    "steam-machine"
+   ]
+  },
+  {
+   "id": "gol-ge-proton-1119",
+   "t": "GE-Proton 11-19 hotfix restores missing patches",
+   "u": "https://www.gamingonlinux.com/2026/12/ge-proton-11-19-hotfix-released-to-fix-up-missing-patches/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-15",
+   "sum": "GloriousEggroll shipped 11-19 because 11-18 left pieces out. It restores controller fallback handling, Steam overlay and Wayland fixes, VRChat video playback and several game-specific fixes.",
+   "tp": [
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-shuttered",
+   "t": "Deal with a cursed presence bleeding through VHS tapes in Shuttered: The Lost Tape",
+   "u": "https://www.gamingonlinux.com/2026/12/deal-with-a-cursed-presence-bleeding-through-vhs-tapes-in-shuttered-the-lost-tape/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-15",
+   "sum": "MorseTeam and Black Lantern Collective's horror adventure has you use a camera against a presence coming through old VHS tapes. It's due in Q3 2027 and is listed for Linux via Proton.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "thn-zotero-mcp",
+   "t": "Official Zotero MCP server release hijacked to deliver malware for Windows and macOS",
+   "u": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "s": "The Hacker News",
+   "d": "2026-12-14",
+   "sum": "Attackers used stolen maintainer credentials to publish a malicious zotero-mcp-server 0.18.1, the package that connects AI assistants to Zotero, and poisoned its Docker images too. Starting the MCP server runs a downloader for native malware; 0.18.0 is the last safe version.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-openai-skydive",
+   "t": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+   "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "s": "TechCrunch",
+   "d": "2026-12-14",
+   "sum": "Skydive in the ChatGPT desktop app lets Pro users control their computer by voice, which OpenAI says is 17 times faster than its existing Voice mode, with a new two-stage safety system. Usage is capped, about 5 hours a week on the $100 plan and 25 on the $500 plan.",
+   "tp": [
+    "ai-tools",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-gemini-agent-tab",
+   "t": "Google's new Gemini agent takes on Muse and Instinct",
+   "u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "s": "TechCrunch",
+   "d": "2026-12-14",
+   "sum": "A new Agent tab in Gemini is rolling out in the U.S., Canada, Australia and South Korea on Android, iOS, web, macOS and Windows. It works in one thread and uses Gmail, Calendar and Drive to research and track products, place orders and call businesses for you.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
   {
    "id": "thn-vite-ai-creds",
    "t": "Attackers exploit a critical Vite bug to plant a backdoor targeting Claude Code and Codex",
@@ -653,39 +737,6 @@
    "sum": "The multiplayer Souls-like is a Switch 2 exclusive.",
    "tp": [
     "releases"
-   ]
-  },
-  {
-   "id": "nx-roundup-nov",
-   "t": "Nexus Mods monthly roundup: November",
-   "u": "https://www.nexusmods.com/portal/news/15681",
-   "s": "Nexus Mods",
-   "d": "2026-11-30",
-   "sum": "A free Premium milestone for collection curators and a batch of Vortex improvements.",
-   "tp": [
-    "modding"
-   ]
-  },
-  {
-   "id": "dt-steam-machine-waitlist",
-   "t": "Valve ends the Steam Machine waitlist and signals a 2027 price hike",
-   "u": "https://www.digitaltrends.com/computing/valve-ends-waitlist-for-steam-machine-and-signals-imminent-price-hike-in-2027/",
-   "s": "Digital Trends",
-   "d": "2026-11-20",
-   "sum": "The 512 GB model is buyable directly while stock lasts; 2 TB signups are closed, with pricing news promised in January.",
-   "tp": [
-    "steam-machine"
-   ]
-  },
-  {
-   "id": "kg-steam-machine-2tb",
-   "t": "Valve's latest Steam Machine update doesn't inspire confidence for 2TB buyers",
-   "u": "https://www.kitguru.net/gaming/matthew-wilson/valves-latest-steam-machine-update-doesnt-inspire-confidence-for-2tb-buyers/",
-   "s": "KitGuru",
-   "d": "2026-11-20",
-   "sum": "Valve can't guarantee 2 TB units to people still queued, and the 512 GB model will go out of stock rather than reopen a waitlist.",
-   "tp": [
-    "steam-machine"
    ]
   },
   {
