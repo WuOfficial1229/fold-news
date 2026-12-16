@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "stories": [
+  {
+   "id": "tc-ai-hulud",
+   "t": "A new kind of cyberattack is targeting coding agents",
+   "u": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "s": "TechCrunch",
+   "d": "2026-12-15",
+   "sum": "Air Security reported AI-Hulud, a self-replicating virus that spreads by infecting the config files coding agents read at the start of each session, like Agents.md or Claude.md. It has reached 385 repositories across 50 accounts, and unlike npm worms it needs no install, since those files load automatically and are rarely scanned.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "thn-ai-agent-netscaler",
+   "t": "Suspected AI agent exploits a critical Citrix NetScaler flaw, stealing configs in a six-hour attack",
+   "u": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "s": "The Hacker News",
+   "d": "2026-12-15",
+   "sum": "Defused Cyber says a single AI pentest agent, rotating across three IPs, ran a public proof-of-concept for CVE-2026-141110 in Citrix NetScaler SVM, then spent about six hours on recon and configuration theft. Citrix patched it the week before.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-allstate-ai-attack",
+   "t": "Allstate admits its massive tech outage was caused by AI-driven cyberattacks",
+   "u": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "s": "TechCrunch",
+   "d": "2026-12-15",
+   "sum": "In a new SEC filing, Allstate says it now believes AI-driven cyberattacks forced it to take applications offline. It's still investigating but expects no material financial hit, and is offering agencies $500 to $15,000 each for outage costs.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "anth-russia-recruit",
+   "t": "Anthropic disrupts use of Claude in a deceptive recruitment operation for Russia's war",
+   "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "s": "Anthropic",
+   "d": "2026-12-15",
+   "sum": "Anthropic says a network run through a Moscow front company used Claude to lure job seekers in places like Zimbabwe and Ecuador with false promises of noncombat work; at least 15 recruits arrived in Russia. Anthropic banned the accounts, shared indicators and built new detection.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-claude-widgets",
+   "t": "Claude now lets you create widgets on iOS and Android",
+   "u": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "s": "TechCrunch",
+   "d": "2026-12-15",
+   "sum": "Pro, Max and Ultra subscribers can describe a widget in chat and add it straight to their home screen; widgets run on the device like mini-apps, no app store needed. It needs Android 12+ or iOS/iPadOS 26.4.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools",
+    "fold"
+   ]
+  },
+  {
+   "id": "gol-sbox-free",
+   "t": "Garry's Mod successor s&box is now free to play",
+   "u": "https://www.gamingonlinux.com/2026/12/garrys-mod-successor-sandbox-is-now-free-to-play/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-15",
+   "sum": "Facepunch made s&box permanently free, restoring its sandbox focus and Steam Workshop support for games, maps, addons and saves. The native Linux build worked well in testing, though Steam Deck and Steam Machine are listed as unsupported.",
+   "tp": [
+    "modding",
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-faugus-gog",
+   "t": "Faugus Launcher 2.6.5 brings full GOG support",
+   "u": "https://www.gamingonlinux.com/2026/12/faugus-launcher-2-6-5-brings-full-gog-support/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-16",
+   "sum": "The Linux launcher now signs in to GOG and installs, updates, repairs and removes games, replacing GOG Galaxy. It also adds cloud saves for GOG and Epic games and lets you change install locations.",
+   "tp": [
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-more-guts",
+   "t": "We Need More GUTS is an online co-op horror-comedy about taking a giant apart",
+   "u": "https://www.gamingonlinux.com/2026/12/we-need-more-guts-is-an-amusing-looking-online-co-op-horror-comedy-about-taking-a-giant-apart/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-15",
+   "sum": "From StoneWellGames: you play tiny aliens dismembering a giant named Dave from inside his body. A playtest or demo is expected in early 2027; Linux via Proton.",
+   "tp": [
+    "horror",
+    "indie"
+   ]
+  },
   {
    "id": "gol-poe2-steam-machine",
    "t": "Path of Exile 2 1.0 is out and so far it's great on the Steam Machine",
@@ -912,18 +1006,6 @@
    "sum": "New real-time voice and live translation models for Gemini.",
    "tp": [
     "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-claude-watch",
-   "t": "You can now use Claude by talking to your Apple Watch",
-   "u": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "s": "TechCrunch",
-   "d": "2026-12-01",
-   "sum": "A dedicated watch app takes voice requests.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
    ]
   },
   {
