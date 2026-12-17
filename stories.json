@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "stories": [
+  {
+   "id": "gol-steam-client-dec17",
+   "t": "Steam client update improves Offline Mode, Steam Input and Big Picture Mode",
+   "u": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-17",
+   "sum": "Valve's stable Steam update saves achievement icons and avatars for Offline Mode and lets Big Picture go offline without internet. For SteamOS and the Steam Machine it restores the Switch to Desktop option during setup, moves the slow-charger notice to Settings > Power and fixes the Remote Play cursor when streaming from a Deck or Steam Machine.",
+   "tp": [
+    "steamos",
+    "steam-machine"
+   ]
+  },
+  {
+   "id": "gol-sanitarium-enhanced",
+   "t": "Psychological horror adventure Sanitarium Enhanced is out now",
+   "u": "https://www.gamingonlinux.com/2026/12/psychological-point-and-click-horror-adventure-sanitarium-enhanced-is-out-now/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-17",
+   "sum": "The 1998 point-and-click horror classic returns with widescreen, a hint mode, smoother movement for high-refresh displays, full controller support and an extras gallery. It runs through Proton and is rated Playable on Steam Deck and Steam Machine.",
+   "tp": [
+    "horror",
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-vulkan-runtime",
+   "t": "Faith Ekstrand of Collabora thinks it's time for a new Vulkan runtime for GPU drivers",
+   "u": "https://www.gamingonlinux.com/2026/12/faith-ekstrand-of-collabora-thinks-its-time-for-a-new-vulkan-runtime-for-gpu-drivers/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-17",
+   "sum": "Ekstrand proposed a common Vulkan runtime for Mesa's open drivers, like Gallium for OpenGL, to cut duplicated work, ease new Vulkan features and keep older games working. It's expected to take years.",
+   "tp": [
+    "perf",
+    "steamos"
+   ]
+  },
+  {
+   "id": "tc-google-titanium",
+   "t": "Google launches Titanium, its first dedicated frontier cyber model",
+   "u": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "s": "TechCrunch",
+   "d": "2026-12-16",
+   "sum": "Titanium is going to a limited group of partners. Google says five researchers and groups used it to find more than 100 zero-days in critical internet systems within 48 hours, and claims it beats OpenAI's GPT Astra and Anthropic's Claude Fable on several benchmarks.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-safety-sworn",
+   "t": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "u": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "s": "TechCrunch",
+   "d": "2026-12-16",
+   "sum": "In sworn statements for a lawsuit by four state attorneys general, former researchers say commercial pressure shaped safety decisions, including Anthropic revising its security policy shortly before launching Claude Opus 4 and OpenAI launch teams approving their own safety cases.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-cognition-zellic",
+   "t": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "u": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "s": "TechCrunch",
+   "d": "2026-12-16",
+   "sum": "The maker of the Devin coding agent bought security firm Zellic and V12, an autonomous app-security agent spun out of it. It follows Cognition's purchase of Corridor Security less than two months ago.",
+   "tp": [
+    "ai-tools",
+    "ai-security"
+   ]
+  },
   {
    "id": "tc-ai-hulud",
    "t": "A new kind of cyberattack is targeting coding agents",
@@ -952,80 +1023,12 @@
    ]
   },
   {
-   "id": "tc-perplexity-ai-hacker",
-   "t": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "u": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "s": "TechCrunch",
-   "d": "2026-12-02",
-   "sum": "The attacker ran on an open-source agent harness called Cairn.",
-   "tp": [
-    "ai-security"
-   ]
-  },
-  {
-   "id": "tc-aws-claude-onprem",
-   "t": "AWS makes Claude available on-premises for the first time",
-   "u": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "s": "TechCrunch",
-   "d": "2026-12-02",
-   "sum": "Claude joins AWS AI Factories, running inside customers' own data centres.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-dots-plus",
-   "t": "OpenAI rolls out its Dots agent to ChatGPT Plus",
-   "u": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "s": "TechCrunch",
-   "d": "2026-12-02",
-   "sum": "Plus subscribers get the Dots agent, with its own tab in the ChatGPT mobile app.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "tc-openai-cursor",
-   "t": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "u": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "s": "TechCrunch",
-   "d": "2026-12-02",
-   "sum": "A planned cutoff of the Cursor coding editor is off following a new deal.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "g-gemini4-live",
-   "t": "Google announces Gemini 4 Live and Gemini 4 Live Translate",
-   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "s": "Google",
-   "d": "2026-12-02",
-   "sum": "New real-time voice and live translation models for Gemini.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
    "id": "ucs-ai-tools-dec",
    "t": "New AI tools: December 2026 roundup",
    "u": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
    "s": "UC Strategies",
    "d": "2026-12-07",
    "sum": "Claude Meetings beta, Gemini computer use on Mac, Microsoft's MAI Code 2 in Copilot, Zapier's agent-built Zaps and more.",
-   "tp": [
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "ai-glm54",
-   "t": "Z.ai releases GLM-5.4 with native vision and open weights",
-   "u": "https://aiindigo.com/arena/event/zhipu-glm-glm-54-released-20261202",
-   "s": "AI Indigo",
-   "d": "2026-12-02",
-   "sum": "Z.ai's first flagship model with built-in vision, published on Hugging Face.",
    "tp": [
     "ai-tools"
    ]
