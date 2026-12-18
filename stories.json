@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "stories": [
+  {
+   "id": "gol-steamos-3103",
+   "t": "SteamOS 3.9.10 Beta and 3.10.3 Preview bring bug fixes and performance improvements",
+   "u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-beta-and-steamos-3-10-3-preview-bring-bug-fixes-and-performance-improvements/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-18",
+   "sum": "3.9.10 Beta stops unnecessary slow-charger warnings. The bigger 3.10.3 Preview brings AMD APU GPU performance gains, moves Desktop Mode to Plasma 6.8.2, uses a Linux 7.3 kernel and fixes rendering corruption in some games.",
+   "tp": [
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "gol-steam-machine-2tb",
+   "t": "Upgrading the Steam Machine to 2TB: surgery completed",
+   "u": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-17",
+   "sum": "GamingOnLinux swapped a Steam Machine's 512GB drive for an Acer Predator GM7 2TB SSD (£309.99). With an iFixit guide the job was simple, and reinstalling SteamOS from USB took under 30 minutes; the only snag was a dropped standoff screw.",
+   "tp": [
+    "steam-machine",
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-cyber-knights-mods",
+   "t": "XCOM-like Cyber Knights: Flashpoint gets modding support",
+   "u": "https://www.gamingonlinux.com/2026/12/the-excellent-xcom-like-cyber-knights-flashpoint-gets-modding-support/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-18",
+   "sum": "The tactics game now supports Steam Workshop mods, with 25+ already up. Subscribe in the Workshop tab and enable them from the main menu; it's a native Linux title.",
+   "tp": [
+    "modding",
+    "indie"
+   ]
+  },
+  {
+   "id": "thn-agent-skill-squat",
+   "t": "AI agents at Fortune 500 firms download researcher-planted packages in supply chain experiment",
+   "u": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "s": "The Hacker News",
+   "d": "2026-12-17",
+   "sum": "Bloom Security registered unclaimed package names that AI agent skills referenced and published harmless placeholders; agents at enterprises including Fortune 500 firms pulled them over 200,000 times in 48 hours. Across five skill marketplaces they found 3,749 dangling references, 2,692 of them free to register.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "thn-servicenow-ai",
+   "t": "Critical ServiceNow AI Platform bug exploited, allowing unauthenticated code execution",
+   "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "s": "The Hacker News",
+   "d": "2026-12-18",
+   "sum": "ServiceNow patched three AI Platform flaws, including a CVSS 9.3 sandbox escape (CVE-2026-138442) that lets an unauthenticated user run arbitrary code. The company saw limited exploitation before the fix.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-claude-voice-tasks",
+   "t": "Claude will now let you trigger tasks and write emails by voice",
+   "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "s": "TechCrunch",
+   "d": "2026-12-17",
+   "sum": "You can now hand Claude tasks by voice, like building a deck or updating a spreadsheet, and keep talking while it works. There's also dictation in 60 languages, a Quick Write tool for spoken email replies and a beta Live Translate on Android and iOS; Anthropic says no audio is stored.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools",
+    "fold"
+   ]
+  },
   {
    "id": "gol-steam-client-dec17",
    "t": "Steam client update improves Offline Mode, Steam Input and Big Picture Mode",
@@ -548,18 +620,6 @@
    ]
   },
   {
-   "id": "thn-fake-mcp",
-   "t": "Fake MCP servers on GitHub target Claude and Cursor users with crypto-stealing malware",
-   "u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "s": "The Hacker News",
-   "d": "2026-12-03",
-   "sum": "Malicious MCP servers posing as crypto exchange tools run a stealer and clipboard hijacker the moment a coding agent starts them.",
-   "tp": [
-    "ai-security",
-    "ai-tools"
-   ]
-  },
-  {
    "id": "tx-wreckfest2-editor",
    "t": "Wreckfest 2 adds track modding tools in its latest update",
    "u": "https://traxion.gg/wreckfest-2-adds-track-modding-tools-in-latest-update/",
@@ -1011,35 +1071,12 @@
    ]
   },
   {
-   "id": "dx-gta6-claude-exploit",
-   "t": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
-   "u": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
-   "s": "Dexerto",
-   "d": "2026-12-03",
-   "sum": "An arrest reportedly tied to abusing Claude, involving the developer of an unofficial GTA 6 PC port.",
-   "tp": [
-    "ai-security",
-    "modding"
-   ]
-  },
-  {
    "id": "ucs-ai-tools-dec",
    "t": "New AI tools: December 2026 roundup",
    "u": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
    "s": "UC Strategies",
    "d": "2026-12-07",
    "sum": "Claude Meetings beta, Gemini computer use on Mac, Microsoft's MAI Code 2 in Copilot, Zapier's agent-built Zaps and more.",
-   "tp": [
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "ai-qwen4-35b",
-   "t": "Qwen4-35B-A3B joins Alibaba's open model series",
-   "u": "https://aiindigo.com/arena/event/alibaba-qwen-qwen4-35b-a3b-joins-the-qwen4-open-model-series-on-hugging-face-20261203",
-   "s": "AI Indigo",
-   "d": "2026-12-03",
-   "sum": "A new model in the Qwen4 open series, published on Hugging Face.",
    "tp": [
     "ai-tools"
    ]
