@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "stories": [
+  {
+   "id": "thn-litellm-proxy",
+   "t": "Critical LiteLLM proxy flaws enable admin takeover and AI provider API key theft",
+   "u": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "s": "The Hacker News",
+   "d": "2026-12-18",
+   "sum": "Five LiteLLM advisories describe flaws that let anyone with a valid key take admin control and steal AI provider API keys and the master key. The full fix is in 1.108.33, 1.112.9, 1.113.7 and 1.114.1; 1.108.21 and 1.111.1 only closed the no-key route.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "thn-fake-muse-apps",
+   "t": "Five fake Meta Muse apps on Apple's App Store hijack Facebook accounts despite 2FA",
+   "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "s": "The Hacker News",
+   "d": "2026-12-19",
+   "sum": "The apps passed review as harmless AI tools, then loaded a Facebook login from a remote server and captured session data, enabling takeovers even with two-factor on. They've been removed; anyone who installed one should uninstall, sign out other sessions and change their password.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-chatgpt-live-video",
+   "t": "OpenAI adds live video chat to ChatGPT",
+   "u": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "s": "TechCrunch",
+   "d": "2026-12-18",
+   "sum": "GPT-Live-1.2, a full-duplex model that understands video, lets you show ChatGPT your surroundings through the camera or share your screen. It's the new default voice mode for paid plans, with a Quip variant for Free and Go users, plus 15 new voices and API access.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-anthropic-pace-wallst",
+   "t": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "u": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "s": "TechCrunch",
+   "d": "2026-12-18",
+   "sum": "Wells Fargo and JPMorgan rate Anthropic overweight and project it could pass $1 trillion in annual revenue by 2031. That sits awkwardly with Anthropic's own calls to slow frontier work, including a six-week delay in pre-training its next model.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
   {
    "id": "gol-steamos-3103",
    "t": "SteamOS 3.9.10 Beta and 3.10.3 Preview bring bug fixes and performance improvements",
@@ -1056,18 +1102,6 @@
    "tp": [
     "ai-security",
     "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-openai-evaluators",
-   "t": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "u": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "s": "TechCrunch",
-   "d": "2026-12-04",
-   "sum": "OpenAI's pilot for hosting outside safety evaluators is already drawing complaints.",
-   "tp": [
-    "ai-platforms",
-    "ai-security"
    ]
   },
   {
