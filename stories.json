@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "stories": [
+  {
+   "id": "tc-anthropic-research-limits",
+   "t": "Is Anthropic restricting AI research for safety, or to 'kneecap' its competitors?",
+   "u": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "s": "TechCrunch",
+   "d": "2026-12-19",
+   "sum": "Co-founder Sam McCandlish said Anthropic's models will be restricted for AI research, and the next Opus will block research on pretraining; users will be told when work is blocked and can continue on an older model. Critics including Tim Sweeney and David Sacks call it anti-competitive.",
+   "tp": [
+    "ai-platforms",
+    "ai-security"
+   ]
+  },
+  {
+   "id": "gol-vampire-survivors-final",
+   "t": "Vampire Survivors announces a Terraria 'Final Update' DLC, with a free update out now",
+   "u": "https://www.gamingonlinux.com/2026/12/vampire-survivors-final-update-dlc-terraria-collab-announced-with-another-free-update-out-now/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-18",
+   "sum": "Free update 1.17.127 adds custom fan-made characters, a new stage, new relics and fixes. Next year's Terraria-themed Final Update expansion promises 30+ characters and 80+ weapons.",
+   "tp": [
+    "indie"
+   ]
+  },
   {
    "id": "thn-litellm-proxy",
    "t": "Critical LiteLLM proxy flaws enable admin takeover and AI provider API key theft",
@@ -1093,18 +1116,6 @@
    ]
   },
   {
-   "id": "anth-oai-crypto",
-   "t": "Anthropic and OpenAI: unreleased models found weaknesses in some internet cryptography",
-   "u": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "s": "Anthropic",
-   "d": "2026-12-05",
-   "sum": "Both labs separately found mathematical weaknesses, say there's no immediate public threat, reported them to the US government and are speeding up post-quantum migration.",
-   "tp": [
-    "ai-security",
-    "ai-platforms"
-   ]
-  },
-  {
    "id": "ucs-ai-tools-dec",
    "t": "New AI tools: December 2026 roundup",
    "u": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
@@ -1113,18 +1124,6 @@
    "sum": "Claude Meetings beta, Gemini computer use on Mac, Microsoft's MAI Code 2 in Copilot, Zapier's agent-built Zaps and more.",
    "tp": [
     "ai-tools"
-   ]
-  },
-  {
-   "id": "ai-opsh",
-   "t": "opsh: a terminal AI assistant that runs commands on Linux servers over SSH",
-   "u": "https://aiindigo.com/tool/opsh",
-   "s": "AI Indigo",
-   "d": "2026-12-05",
-   "sum": "A command-line assistant for managing Linux boxes remotely.",
-   "tp": [
-    "ai-tools",
-    "steamos"
    ]
   }
  ]
