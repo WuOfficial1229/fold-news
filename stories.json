@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "stories": [
+  {
+   "id": "gol-linux-74",
+   "t": "Linux 7.4 is out with AMD HDMI 2.1 enabled by default and more handheld improvements",
+   "u": "https://www.gamingonlinux.com/2026/12/linux-kernel-7-4-is-out-now-with-amd-hdmi-2-1-enabled-by-default-and-more-gaming-handheld-improvements/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-21",
+   "sum": "Kernel 7.4 turns on HDMI 2.1 by default for AMD GPUs, with HDMI VRR, FreeSync and Auto Low Latency Mode. It also adds Switch 2 controller support, initial Steam Frame support and power and charging controls for handhelds like the ROG Xbox Ally X.",
+   "tp": [
+    "steamos",
+    "perf",
+    "steam-machine"
+   ]
+  },
+  {
+   "id": "gol-itchio-breach",
+   "t": "itch.io reveals a security incident exposing an old 2015 database",
+   "u": "https://www.gamingonlinux.com/2026/12/game-store-itch-io-revealed-a-security-incident/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-21",
+   "sum": "On December 15 an attacker breached an older itch.io server and took a 2015 database copy (usernames, emails, password hashes, some purchase and developer data) and 2013 source code. If your account dates to April 2015 or earlier and you reused that password, change it, and turn on two-factor.",
+   "tp": [
+    "indie"
+   ]
+  },
+  {
+   "id": "gol-scavland-linux",
+   "t": "Post-apocalyptic survival game Scavland drops Unity and comes to Linux",
+   "u": "https://www.gamingonlinux.com/2026/12/post-apocalyptic-action-survival-game-scavland-drops-unity-and-comes-to-linux/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-21",
+   "sum": "Update 0.9.0 moves the survival RPG to the studio's own Shadow Engine and adds native Linux support. It's listed as Steam Deck Verified and Steam Machine Verified.",
+   "tp": [
+    "steamos",
+    "steam-machine"
+   ]
+  },
   {
    "id": "tc-anthropic-research-limits",
    "t": "Is Anthropic restricting AI research for safety, or to 'kneecap' its competitors?",
@@ -1101,18 +1137,6 @@
    "sum": "The government lab's new cyber-attack test ranges put an open model level with Anthropic's top cyber performer.",
    "tp": [
     "ai-security"
-   ]
-  },
-  {
-   "id": "ruflo-mcp-injection",
-   "t": "Claude Flow v3.83.0 scans MCP tool output for prompt injection",
-   "u": "https://github.com/ruvnet/ruflo/releases/tag/v3.83.0",
-   "s": "GitHub",
-   "d": "2026-12-06",
-   "sum": "The agent orchestration tool now checks what MCP tools return for injected instructions.",
-   "tp": [
-    "ai-security",
-    "ai-tools"
    ]
   },
   {
