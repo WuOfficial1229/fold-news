@@ -1,6 +1,125 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "stories": [
+  {
+   "id": "gol-steamos-3910-stable",
+   "t": "SteamOS 3.9.10 stable and 3.10.3 Beta released",
+   "u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-10-and-steamos-3-10-3-beta-released-with-major-upgrades/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-22",
+   "sum": "SteamOS 3.9.10 is now stable and 3.10.3 has moved to Beta. For the Steam Machine, the Beta fixes longer shutdown times on some setups and improves compatibility with some HDMI ARC and eARC audio setups.",
+   "tp": [
+    "steamos",
+    "steam-machine"
+   ]
+  },
+  {
+   "id": "gol-lsfg-4-linux",
+   "t": "Lossless Scaling frame generation 4.0 arrives on Linux with a big lsfg-vk upgrade",
+   "u": "https://www.gamingonlinux.com/2026/12/lossless-scaling-frame-generation-4-0-arrives-on-linux-with-a-big-upgrade-to-lsfg-vk/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-22",
+   "sum": "lsfg-vk 2.1.0 brings Lossless Scaling 4.0's new frame generation model to Linux, with better motion handling and less ghosting, plus HDR support and MangoHud Next integration. The developer says it runs slightly faster on Linux than Windows and uses less VRAM.",
+   "tp": [
+    "perf",
+    "steamos",
+    "modding"
+   ]
+  },
+  {
+   "id": "gol-mesa-2633",
+   "t": "Mesa 26.3.3 is out as possibly the largest Mesa stable release ever",
+   "u": "https://www.gamingonlinux.com/2026/12/mesa-26-3-3-linux-graphics-drivers-out-now-as-possibly-the-largest-mesa-stable-release-ever/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-22",
+   "sum": "A huge batch of bug fixes across Mesa's open Linux graphics drivers lands just before the holidays. 26.3.4 is due December 30.",
+   "tp": [
+    "perf",
+    "steamos"
+   ]
+  },
+  {
+   "id": "gol-car-park-workshop",
+   "t": "Tycoon sim Car Park Capital gets Steam Workshop support",
+   "u": "https://www.gamingonlinux.com/2026/12/the-wonderful-tycoon-building-sim-car-park-capital-gets-steam-workshop-support/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-22",
+   "sum": "Version 1.1.0 adds Steam Workshop for sharing custom scenarios and blueprints, plus player-built blueprints during play, UI scaling options and Save As.",
+   "tp": [
+    "modding",
+    "indie"
+   ]
+  },
+  {
+   "id": "gol-god-save-birmingham",
+   "t": "Devolver Digital to publish medieval zombie survival sim God Save Birmingham",
+   "u": "https://www.gamingonlinux.com/2026/12/devolver-digital-to-publish-medieval-zombie-survival-sim-god-save-birmingham/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-22",
+   "sum": "Ocean Drive Studio's physics-driven medieval zombie survival game enters Early Access in March 2027 with Devolver publishing. Linux via Proton.",
+   "tp": [
+    "horror"
+   ]
+  },
+  {
+   "id": "thn-fake-skills-sh",
+   "t": "Nearly 5,000 fake AI agent skills flood skills.sh rankings to spread a Windows infostealer",
+   "u": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "s": "The Hacker News",
+   "d": "2026-12-21",
+   "sum": "JFrog found thousands of fake coding-agent skills on skills.sh (later about 9,100) that run a bundled script on install and pull an infostealer targeting browser passwords, cookies and crypto wallets. No victims were seen, and Vercel removed the sources from the rankings.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "thn-gemini-cli-prs",
+   "t": "Attackers run malicious code in Gemini CLI and other builds via unmerged pull requests",
+   "u": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "s": "The Hacker News",
+   "d": "2026-12-21",
+   "sum": "Two waves of pull requests ran attacker code in CI and preview builds of Gemini CLI, Genesis and tRPC without ever being merged; at Gemini CLI an API key was exposed in an encrypted file. Researchers advise rotating secrets and keeping them away from fork builds.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-claude-56",
+   "t": "Anthropic releases Sonnet and Opus 5.6 with enhanced 3D skills",
+   "u": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "s": "TechCrunch",
+   "d": "2026-12-21",
+   "sum": "Version 5.6 arrives about three months after 5.5, at the same price, with notably higher scores on coding and legal benchmarks. It also adds a 3D Build artifact that makes editable 3D models you can share or export to CAD.",
+   "tp": [
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-gpt62-cyber",
+   "t": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "u": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "s": "TechCrunch",
+   "d": "2026-12-21",
+   "sum": "GPT-6.2 Cyber is out for vetted teams in OpenAI's Daybreak Red program with some guardrails relaxed. OpenAI says it beat GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2 on ExploitBench Plus.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "tc-pi-roam",
+   "t": "Earendil releases Pi Roam, an open source agentic operating system",
+   "u": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "s": "TechCrunch",
+   "d": "2026-12-21",
+   "sum": "The Vienna company behind the open-source Pi AI harness raised a $25M seed and launched Pi Roam, where several people can build, share and run AI agents together remotely. A paid inference service, Radius, helps fund the open-source work.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
   {
    "id": "gol-linux-74",
    "t": "Linux 7.4 is out with AMD HDMI 2.1 enabled by default and more handheld improvements",
@@ -703,17 +822,6 @@
    ]
   },
   {
-   "id": "thn-recap-dec7",
-   "t": "Weekly recap: AI-powered attacks, fake MCP servers, a new LLM jailbreak and more",
-   "u": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "s": "The Hacker News",
-   "d": "2026-12-07",
-   "sum": "An FBI warning on autonomous attack frameworks, poisoned coding-agent plugins, Trend Micro's 'sockpuppeting' jailbreak and a Docker Sandboxes flaw that leaks API keys.",
-   "tp": [
-    "ai-security"
-   ]
-  },
-  {
    "id": "fb-ai-hacking-tools",
    "t": "Chinese AI hacking tools are behind an explosion in global cyberattacks",
    "u": "https://forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech",
@@ -1137,17 +1245,6 @@
    "sum": "The government lab's new cyber-attack test ranges put an open model level with Anthropic's top cyber performer.",
    "tp": [
     "ai-security"
-   ]
-  },
-  {
-   "id": "ucs-ai-tools-dec",
-   "t": "New AI tools: December 2026 roundup",
-   "u": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
-   "s": "UC Strategies",
-   "d": "2026-12-07",
-   "sum": "Claude Meetings beta, Gemini computer use on Mac, Microsoft's MAI Code 2 in Copilot, Zapier's agent-built Zaps and more.",
-   "tp": [
-    "ai-tools"
    ]
   }
  ]
