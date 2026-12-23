@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "stories": [
+  {
+   "id": "thn-storm-3429",
+   "t": "Microsoft links Ivanti credential abuse to a suspected AI-assisted Storm-3429 campaign",
+   "u": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "s": "The Hacker News",
+   "d": "2026-12-22",
+   "sum": "Since December 19, Storm-3429 has used stolen app credentials on Ivanti integrations in Entra ID to read mailboxes and keep access. Microsoft and Ivanti say it's automated with AI tooling including the ARTEX agentic framework, with a human still directing; Ivanti took its cloud ITSM offline and urges credential rotation.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "tc-devin-mobile",
+   "t": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "s": "TechCrunch",
+   "d": "2026-12-22",
+   "sum": "Developers can start Devin sessions, get pinged when it needs input, and review and merge pull requests from their phone. An Android app, built by one of Devin's own bots, is in open testing on Google Play.",
+   "tp": [
+    "ai-tools",
+    "fold"
+   ]
+  },
+  {
+   "id": "ph-nvdriver",
+   "t": "Benchmarking the AI- and Rust-built NVDRIVER against Nouveau and NVIDIA's driver",
+   "u": "https://www.phoronix.com/review/nvdriver-benchmarks",
+   "s": "Phoronix",
+   "d": "2026-12-21",
+   "sum": "NVDRIVER is a reverse-engineered open-source Linux kernel driver for NVIDIA GPUs, written largely with AI and Rust as a drop-in for NVIDIA's own. Phoronix couldn't get a display working on an RTX 4080 or 5080, so it tested GPU compute against NVIDIA R620 and Nouveau.",
+   "tp": [
+    "perf",
+    "ai-tools"
+   ]
+  },
   {
    "id": "gol-steamos-3910-stable",
    "t": "SteamOS 3.9.10 stable and 3.10.3 Beta released",
@@ -708,17 +743,6 @@
    ]
   },
   {
-   "id": "nx-hidden-gems-dec",
-   "t": "Nexus Mods Hidden Gems: Witchers, Wizards and Wutai",
-   "u": "https://www.nexusmods.com/news/15307",
-   "s": "Nexus Mods",
-   "d": "2026-12-08",
-   "sum": "The latest Hidden Gems spotlights lesser-known mods: Grab n' Throw for Fallout New Vegas, Hardcore Survival for Skyrim SE, Multicultural Midgar for FF7 Remake, a witcher school mod for Morrowind and Mad Destruction for Oblivion Remastered.",
-   "tp": [
-    "modding"
-   ]
-  },
-  {
    "id": "dc-twin-peaks",
    "t": "Twin Peaks game footage takes Dale Cooper back into the Black Lodge",
    "u": "https://www.dreadcentral.com/news/600160/twin-peaks-game-trailer/",
@@ -1222,29 +1246,6 @@
    "tp": [
     "ai-platforms",
     "ai-tools"
-   ]
-  },
-  {
-   "id": "tc-anthropic-crypto-ban",
-   "t": "Anthropic bans using Claude to research flaws in widely used encryption",
-   "u": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "s": "TechCrunch",
-   "d": "2026-12-08",
-   "sum": "New guardrails stop Claude users from researching ways to break common encryption.",
-   "tp": [
-    "ai-security",
-    "ai-platforms"
-   ]
-  },
-  {
-   "id": "aisi-kimi-cyber",
-   "t": "UK AISI: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
-   "u": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "s": "UK AI Security Institute",
-   "d": "2026-12-08",
-   "sum": "The government lab's new cyber-attack test ranges put an open model level with Anthropic's top cyber performer.",
-   "tp": [
-    "ai-security"
    ]
   }
  ]
