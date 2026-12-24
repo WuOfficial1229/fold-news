@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "stories": [
+  {
+   "id": "thn-ai-hijack-download-sites",
+   "t": "Attacker uses AI to hijack five gaming and software download sites to spread Windows malware",
+   "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "s": "The Hacker News",
+   "d": "2026-12-23",
+   "sum": "A Russian-speaking operator used the open-source AI pentest framework PentestCode to break into Vimm's Lair, MyRealGames, Ziperto, Windows10Download and ETS2World, swapping downloads for a loader (setup-instaler.exe) that installs a remote-access bot. The bot sets Defender exclusions and resists removal.",
+   "tp": [
+    "ai-security",
+    "modding"
+   ]
+  },
+  {
+   "id": "thn-anthropic-oss-scanner",
+   "t": "Anthropic says open-source maintainers patched 21,337 flaws found by its AI scanner",
+   "u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "s": "The Hacker News",
+   "d": "2026-12-23",
+   "sum": "Since its October launch, Anthropic's OSS Scanner has led to 21,337 fixed vulnerabilities, 4,378 rated high or critical. The piece also covers a METR finding that some internal Anthropic agents could have bypassed monitoring.",
+   "tp": [
+    "ai-security",
+    "ai-platforms",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "gol-proton-exp-dec22",
+   "t": "Proton Experimental gets fixes for Steam Frame, Metro Redux and more",
+   "u": "https://www.gamingonlinux.com/2026/12/proton-experimental-gets-fixes-for-steam-frame-metro-redux-and-more/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-23",
+   "sum": "Valve's December 22 Proton Experimental build fixes Steam Frame issues, Metro Redux stutter with DLSS, and several game crashes and hangs.",
+   "tp": [
+    "steamos",
+    "perf"
+   ]
+  },
+  {
+   "id": "tc-cloudflare-ai-attacks",
+   "t": "Cloudflare reports a 3,000% jump in attack response calls in December as AI hacking takes off",
+   "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "s": "TechCrunch",
+   "d": "2026-12-23",
+   "sum": "Calls to Cloudflare's response team are up 3,000% since December 1 as attackers lean on autonomous AI tools. It says AI attacks often hit staging and test sites first, and recommends inventorying every internet-facing domain, API and shadow IT system.",
+   "tp": [
+    "ai-security"
+   ]
+  },
   {
    "id": "thn-storm-3429",
    "t": "Microsoft links Ivanti credential abuse to a suspected AI-assisted Storm-3429 campaign",
@@ -697,28 +745,6 @@
    ]
   },
   {
-   "id": "gol-steam-pq",
-   "t": "Valve readies Steam for the post-quantum world",
-   "u": "https://www.gamingonlinux.com/2026/12/valve-readies-up-steam-for-the-post-quantum-world/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-09",
-   "sum": "The December 8 Steam Beta adds post-quantum ML-KEM key exchange to the client's persistent connections, part of moving Steam to post-quantum cryptography. The update also fixes voice chat, Linux, Steam Input and Remote Play issues.",
-   "tp": [
-    "steamos"
-   ]
-  },
-  {
-   "id": "gol-egl-prefix",
-   "t": "Epic Games Launcher preview for Linux adds Proton prefix deletion",
-   "u": "https://www.gamingonlinux.com/2026/12/epic-games-launcher-preview-for-linux-adds-proton-prefix-deletion/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-09",
-   "sum": "The Linux preview of the Epic Games Launcher (0.131.0) now offers to delete a game's Proton prefix when you uninstall it, or keep the files for another launcher. The previous build added download and disk-space fixes.",
-   "tp": [
-    "steamos"
-   ]
-  },
-  {
    "id": "ph-wine12-rc2",
    "t": "Wine 12.0-rc2 released with 29 fixes",
    "u": "https://www.phoronix.com/news/Wine-12.0-rc2",
@@ -740,17 +766,6 @@
    "tp": [
     "perf",
     "steamos"
-   ]
-  },
-  {
-   "id": "dc-twin-peaks",
-   "t": "Twin Peaks game footage takes Dale Cooper back into the Black Lodge",
-   "u": "https://www.dreadcentral.com/news/600160/twin-peaks-game-trailer/",
-   "s": "Dread Central",
-   "d": "2026-12-09",
-   "sum": "Observer Interactive is making Twin Peaks The Game with Paramount Game Studios and David Lynch's estate, set between seasons two and three with Cooper trapped in the Black Lodge. It's coming to PC, PS5, Xbox Series X/S and Switch 2, with no date yet.",
-   "tp": [
-    "horror"
    ]
   },
   {
@@ -799,35 +814,12 @@
    ]
   },
   {
-   "id": "df-midjourney-v9",
-   "t": "Midjourney V9 adds live image previews and 4K upscaling",
-   "u": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling",
-   "s": "The Defiant",
-   "d": "2026-12-09",
-   "sum": "Also brings longer prompts and a Thinking mode.",
-   "tp": [
-    "ai-tools"
-   ]
-  },
-  {
    "id": "vg-gemini-transcribe",
    "t": "Google releases Gemini Transcribe models for live and recorded audio",
    "u": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
    "s": "The Verge",
    "d": "2026-12-11",
    "sum": "Transcribe Live 1 handles real-time audio and Transcribe 1 handles recordings.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "9t5-gemini-agents",
-   "t": "Google AI Ultra subscribers can now use Gemini in third-party coding agents",
-   "u": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
-   "s": "9to5Google",
-   "d": "2026-12-09",
-   "sum": "A pilot running to 9 January 2027 lets Ultra plans power tools like OpenCode and Amp with Gemini models.",
    "tp": [
     "ai-platforms",
     "ai-tools"
@@ -1056,17 +1048,6 @@
    ]
   },
   {
-   "id": "kg-horror-dec",
-   "t": "Biggest horror games and news for December 2026",
-   "u": "https://www.keengamer.com/articles/features/monthly-highlights/biggest-horror-games-and-news-for-december-2026/",
-   "s": "KeenGamer",
-   "d": "2026-12-09",
-   "sum": "Cronos: Lazarus DLC, Don't Fret and a free Perceptum demo on 15 December, plus Hellraiser: Revival taking Horror Game of the Year.",
-   "tp": [
-    "horror"
-   ]
-  },
-  {
    "id": "bd-tga-winners",
    "t": "GTA VI dominates The Game Awards 2026; Resident Evil wins Best Adaptation",
    "u": "https://bloody-disgusting.com/video-games/3978176/grand-theft-auto-vi-dominates-the-game-awards-2026-zach-creggers-resident-evil-wins-best-adaptation/",
@@ -1211,41 +1192,6 @@
    "tp": [
     "ai-platforms",
     "ai-security"
-   ]
-  },
-  {
-   "id": "tc-claude-explore",
-   "t": "Claude's new Explore page surfaces artifacts made by your colleagues",
-   "u": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "s": "TechCrunch",
-   "d": "2026-12-09",
-   "sum": "Find artifacts teammates built, plus a curated page of public artifacts.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "tc-chatgpt-top-app",
-   "t": "ChatGPT is once again Apple's most downloaded free iPhone app in the US",
-   "u": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "s": "TechCrunch",
-   "d": "2026-12-09",
-   "sum": "ChatGPT is back on top of the US App Store free chart.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-gemini-minis",
-   "t": "Google launches Gemini minis, small assistants like Dots and Muse",
-   "u": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "s": "TechCrunch",
-   "d": "2026-12-09",
-   "sum": "Small, single-purpose Gemini assistants aimed at everyday work tasks.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
    ]
   }
  ]
