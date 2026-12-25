@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "stories": [
+  {
+   "id": "thn-papercut-ai-attacks",
+   "t": "PaperCut warns of active exploitation of unpatched flaws in what it calls AI-generated attacks",
+   "u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "s": "The Hacker News",
+   "d": "2026-12-24",
+   "sum": "Attackers are chaining several zero-days in internet-facing PaperCut NG/MF print servers in multi-step attacks PaperCut describes as AI-generated. Anthropic's security lab reportedly spotted the activity and used Claude to reproduce the exploits; fixes are due December 28, so block public access until then.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "thn-hf-lora-probes",
+   "t": "Researchers uncover 40+ Hugging Face repositories used to test attacks on AI infrastructure",
+   "u": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "s": "The Hacker News",
+   "d": "2026-12-24",
+   "sum": "JFrog found repos with malicious pickle payloads, malformed SafeTensors and SSRF probes aimed at backends that load LoRA models, with fal.ai a likely target. One of the two accounts had been active since 2023; JFrog couldn't confirm a compromise.",
+   "tp": [
+    "ai-security",
+    "ai-tools"
+   ]
+  },
+  {
+   "id": "tc-things-mcp",
+   "t": "To-do app Things now works with ChatGPT and Claude",
+   "u": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "s": "TechCrunch",
+   "d": "2026-12-24",
+   "sum": "Things now supports MCP in public beta, so Claude and ChatGPT can create and manage to-dos and projects. A local Mac server has full access, while a cloud server can write from mobile AI apps but can't read your data.",
+   "tp": [
+    "ai-tools"
+   ]
+  },
   {
    "id": "thn-ai-hijack-download-sites",
    "t": "Attacker uses AI to hijack five gaming and software download sites to spread Windows malware",
@@ -733,18 +767,6 @@
    ]
   },
   {
-   "id": "tc-gemini-chrome-skills",
-   "t": "Gemini in Chrome can now automatically apply saved AI skills",
-   "u": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "s": "TechCrunch",
-   "d": "2026-12-10",
-   "sum": "Gemini in Chrome can now apply saved skills, reusable instruction sets, on its own when they fit the page and task, with a per-skill on/off switch. You can also build skills by chatting with Gemini and attach reference files like style guides. It's rolling out on Chrome desktop.",
-   "tp": [
-    "ai-tools",
-    "ai-platforms"
-   ]
-  },
-  {
    "id": "ph-wine12-rc2",
    "t": "Wine 12.0-rc2 released with 29 fixes",
    "u": "https://www.phoronix.com/news/Wine-12.0-rc2",
@@ -769,28 +791,6 @@
    ]
   },
   {
-   "id": "gol-sword-banner",
-   "t": "Try the demo for Sword & Banner, a pixel-art Mount & Blade meets RTS",
-   "u": "https://www.gamingonlinux.com/2026/12/try-the-demo-for-sword-banner-a-pixel-art-mount-blade-meets-rts/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-10",
-   "sum": "Classic pixel battles with a Mount & Blade-style campaign; a demo is out now.",
-   "tp": [
-    "indie"
-   ]
-  },
-  {
-   "id": "gol-fulfillment-center",
-   "t": "Survive your shift as the last human in Fulfillment Center",
-   "u": "https://www.gamingonlinux.com/2026/12/survive-your-shift-as-the-last-human-in-fulfillment-center/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-10",
-   "sum": "Wristwork revealed its third game with a first trailer.",
-   "tp": [
-    "indie"
-   ]
-  },
-  {
    "id": "bd-bioshock-memento",
    "t": "BioShock Memento Mori announced alongside a remake of the original BioShock",
    "u": "https://bloody-disgusting.com/video-games/3978132/bioshock-memento-mori-announced-alongside-remake-of-the-original-bioshock-coming-in-2028-trailer/",
@@ -800,17 +800,6 @@
    "tp": [
     "horror",
     "releases"
-   ]
-  },
-  {
-   "id": "tc-instinct-rcs",
-   "t": "Instinct brings its AI agent to Google Messages with RCS support",
-   "u": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "s": "TechCrunch",
-   "d": "2026-12-10",
-   "sum": "The agent now works inside Android's built-in messaging app.",
-   "tp": [
-    "ai-tools"
    ]
   },
   {
@@ -835,41 +824,6 @@
    "tp": [
     "ai-platforms",
     "ai-tools"
-   ]
-  },
-  {
-   "id": "fb-ai-hacking-tools",
-   "t": "Chinese AI hacking tools are behind an explosion in global cyberattacks",
-   "u": "https://forbes.com/sites/thomasbrewster/2026/12/10/ai-cyberattacks-using-china-tech",
-   "s": "Forbes",
-   "d": "2026-12-10",
-   "sum": "Criminals are repurposing AI pentest tools like Artex and CyberStrikeAI to automate attacks; Chainalysis took its tools offline for nearly a week after a breach.",
-   "tp": [
-    "ai-security"
-   ]
-  },
-  {
-   "id": "tx-wreckfest2-editor",
-   "t": "Wreckfest 2 adds track modding tools in its latest update",
-   "u": "https://traxion.gg/wreckfest-2-adds-track-modding-tools-in-latest-update/",
-   "s": "Traxion",
-   "d": "2026-12-10",
-   "sum": "Update 10 brings a Community Editor for building tracks from 1,000+ assets or imported files, Steam Workshop sharing and a Mod Manager.",
-   "tp": [
-    "modding"
-   ]
-  },
-  {
-   "id": "gol-steamos-398",
-   "t": "SteamOS 3.9.8 is out with frame timing improvements",
-   "u": "https://www.gamingonlinux.com/2026/12/steamos-3-9-8-out-now-bringing-frame-timing-improvements/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-10",
-   "sum": "Smoother frame pacing for the framerate limiter with and without VRR, plus fixes for crashes, HDR saturation and Remote Play on NVIDIA GPUs.",
-   "tp": [
-    "steamos",
-    "steam-machine",
-    "perf"
    ]
   },
   {
@@ -1015,39 +969,6 @@
    ]
   },
   {
-   "id": "gol-reflex2",
-   "t": "NVIDIA Reflex 2 released, with THE FINALS as the first supported game",
-   "u": "https://www.gamingonlinux.com/2026/12/nvidia-reflex-2-released-with-the-finals-as-the-first-supported-game/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-10",
-   "sum": "NVIDIA's latency-reduction tech reaches its second version, starting with THE FINALS.",
-   "tp": [
-    "perf"
-   ]
-  },
-  {
-   "id": "gol-toxic-frontier",
-   "t": "Toxic Frontier has a must-try demo where you clean up the world",
-   "u": "https://www.gamingonlinux.com/2026/12/toxic-frontier-has-a-must-try-demo-where-you-clean-up-the-world/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-10",
-   "sum": "A demo mixing roguelike deckbuilding with city-building.",
-   "tp": [
-    "indie"
-   ]
-  },
-  {
-   "id": "gol-rct-wonderworks",
-   "t": "RollerCoaster Tycoon Wonderworks arrives January 21, 2027",
-   "u": "https://www.gamingonlinux.com/2026/12/rollercoaster-tycoon-wonderworks-arrives-january-21-2027/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-10",
-   "sum": "The new RollerCoaster Tycoon enters Early Access on 21 January 2027.",
-   "tp": [
-    "releases"
-   ]
-  },
-  {
    "id": "bd-tga-winners",
    "t": "GTA VI dominates The Game Awards 2026; Resident Evil wins Best Adaptation",
    "u": "https://bloody-disgusting.com/video-games/3978176/grand-theft-auto-vi-dominates-the-game-awards-2026-zach-creggers-resident-evil-wins-best-adaptation/",
@@ -1180,18 +1101,6 @@
    "sum": "The multiplayer Souls-like is a Switch 2 exclusive.",
    "tp": [
     "releases"
-   ]
-  },
-  {
-   "id": "anth-risk-report",
-   "t": "Anthropic updates its alignment and AI R&D risk assessments",
-   "u": "https://www.anthropic.com/news/risk-report-updates",
-   "s": "Anthropic",
-   "d": "2026-12-10",
-   "sum": "Two updates to the August 2026 Risk Report, covering misalignment and automated AI research.",
-   "tp": [
-    "ai-platforms",
-    "ai-security"
    ]
   }
  ]
