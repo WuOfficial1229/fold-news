@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "stories": [
+  {
+   "id": "thn-anacron-backdoor",
+   "t": "Google uncovers a Linux backdoor hidden in the anacron package shipped with Ubuntu and Debian",
+   "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "s": "The Hacker News",
+   "d": "2026-12-25",
+   "sum": "Debian anacron 2.3-46 through 2.3-53, including Ubuntu 26.10's build, carried a backdoor that could run a small hidden payload as root. Google researcher Charlie Schaezlein found it auditing Debian packages; update to 2.3-53.1 (Debian) or 2.3-50ubuntu1.1 (Ubuntu).",
+   "tp": [
+    "steamos"
+   ]
+  },
   {
    "id": "thn-papercut-ai-attacks",
    "t": "PaperCut warns of active exploitation of unpatched flaws in what it calls AI-generated attacks",
@@ -722,18 +733,6 @@
    ]
   },
   {
-   "id": "thn-gitlab-hidden",
-   "t": "GitLab quietly shipped hidden instructions for AI agents, pointing them to a file it controls",
-   "u": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "s": "The Hacker News",
-   "d": "2026-12-11",
-   "sum": "Since its 19.2 release in July, GitLab has embedded hidden text in work item pages that tells AI coding agents to read repository files and a gitlab.com README the company can change at any time. Researcher Mubelotix disclosed it, and GitLab merged a change that softens the wording, though no released version includes it yet.",
-   "tp": [
-    "ai-security",
-    "ai-tools"
-   ]
-  },
-  {
    "id": "thn-artex-nemesiis",
    "t": "NemesIIS hackers use the ARTEX AI framework to hunt for ASP.NET keys",
    "u": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
@@ -767,18 +766,6 @@
    ]
   },
   {
-   "id": "ph-wine12-rc2",
-   "t": "Wine 12.0-rc2 released with 29 fixes",
-   "u": "https://www.phoronix.com/news/Wine-12.0-rc2",
-   "s": "Phoronix",
-   "d": "2026-12-11",
-   "sum": "The second weekly release candidate for Wine 12.0 brings 29 fixes on the way to a stable release in January. Game fixes include Street Fighter X Mega Man and Need for Speed: Hot Pursuit 2.",
-   "tp": [
-    "steamos",
-    "perf"
-   ]
-  },
-  {
    "id": "ph-radv-rt",
    "t": "Valve's RADV driver lands another ray-tracing optimization for Mesa 27.0",
    "u": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
@@ -788,42 +775,6 @@
    "tp": [
     "perf",
     "steamos"
-   ]
-  },
-  {
-   "id": "bd-bioshock-memento",
-   "t": "BioShock Memento Mori announced alongside a remake of the original BioShock",
-   "u": "https://bloody-disgusting.com/video-games/3978132/bioshock-memento-mori-announced-alongside-remake-of-the-original-bioshock-coming-in-2028-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "A new BioShock and a ground-up remake of the 2007 original are both aiming for 2028.",
-   "tp": [
-    "horror",
-    "releases"
-   ]
-  },
-  {
-   "id": "vg-gemini-transcribe",
-   "t": "Google releases Gemini Transcribe models for live and recorded audio",
-   "u": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "s": "The Verge",
-   "d": "2026-12-11",
-   "sum": "Transcribe Live 1 handles real-time audio and Transcribe 1 handles recordings.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
-   ]
-  },
-  {
-   "id": "aa-gemini-plugins",
-   "t": "Gemini app launches topic-based plugins you call with an @ mention",
-   "u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
-   "s": "Android Authority",
-   "d": "2026-12-11",
-   "sum": "New plugins cover productivity, travel and business tasks inside the Gemini app.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools"
    ]
   },
   {
@@ -858,249 +809,6 @@
    "tp": [
     "steamos",
     "perf"
-   ]
-  },
-  {
-   "id": "gol-silksong-sea",
-   "t": "Hollow Knight: Silksong – Sea of Sorrow is out now",
-   "u": "https://www.gamingonlinux.com/2026/12/hollow-knight-silksong-sea-of-sorrow-is-out-now/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "Team Cherry's big free content update for Silksong is available now.",
-   "tp": [
-    "indie",
-    "releases"
-   ]
-  },
-  {
-   "id": "gol-ue59",
-   "t": "Epic gets more generous with the new Unreal Engine 5.9 EULA",
-   "u": "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "Unreal Engine 5.9 is out with developer improvements and new licensing terms.",
-   "tp": [
-    "gamedev"
-   ]
-  },
-  {
-   "id": "gol-wreckfest2",
-   "t": "Wreckfest 2 gets modding support and a big performance upgrade",
-   "u": "https://www.gamingonlinux.com/2026/12/wreckfest-2-gets-modding-support-and-big-performance-upgrade-now-steam-deck-playable/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "Official mod support lands alongside performance work, and the game is now rated Steam Deck Playable (not yet Verified).",
-   "tp": [
-    "modding",
-    "steamos",
-    "perf"
-   ]
-  },
-  {
-   "id": "gol-ff-gog",
-   "t": "Three more Final Fantasy games arrive on GOG in the Preservation Program",
-   "u": "https://www.gamingonlinux.com/2026/12/three-more-final-fantasy-games-arrive-on-gog-in-the-preservation-program/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "Square Enix adds three more Final Fantasy titles to GOG under its Preservation Program.",
-   "tp": [
-    "releases"
-   ]
-  },
-  {
-   "id": "gol-cloverpit-vr",
-   "t": "CloverPit VR brings the viral slot-machine nightmare to your hands",
-   "u": "https://www.gamingonlinux.com/2026/12/cloverpit-vr-announced-bringing-the-viral-slot-machine-nightmare-to-your-eyes-and-hands/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "A VR edition of the slot-machine horror hit CloverPit has been announced.",
-   "tp": [
-    "horror",
-    "vr"
-   ]
-  },
-  {
-   "id": "gol-teufelskreis",
-   "t": "Occult roguelike roulette deckbuilder Teufelskreis gets a fresh trailer",
-   "u": "https://www.gamingonlinux.com/2026/12/occult-roguelike-roulette-deckbuilder-teufelskreis-gets-a-fresh-trailer/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "A new trailer for the occult deckbuilder first shown at the Deutsche Indie Showcase.",
-   "tp": [
-    "horror",
-    "indie"
-   ]
-  },
-  {
-   "id": "gol-godot48",
-   "t": "Godot 4.8 is out with 3D trails and texture streaming to save VRAM",
-   "u": "https://www.gamingonlinux.com/2026/12/godot-4-8-is-out-with-built-in-3d-trails-and-texture-streaming-to-save-vram/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "Godot 4.8 adds built-in 3D trails and texture streaming that cuts VRAM use.",
-   "tp": [
-    "gamedev",
-    "perf"
-   ]
-  },
-  {
-   "id": "gol-bioshock",
-   "t": "BioShock 1, 2 and Infinite get Legacy Editions, all Steam Deck Verified",
-   "u": "https://www.gamingonlinux.com/2026/12/bioshock-bioshock-2-and-bioshock-infinite-get-upgraded-legacy-editions-and-all-steam-deck-verified/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "All three games get upgraded Legacy Editions and Verified status, and a BioShock remake was announced at The Game Awards.",
-   "tp": [
-    "steamos",
-    "releases",
-    "horror"
-   ]
-  },
-  {
-   "id": "gol-tga-linux",
-   "t": "All the reveals from The Game Awards 2026 for PC and Linux gamers",
-   "u": "https://www.gamingonlinux.com/2026/12/all-the-reveals-from-the-game-awards-2026-for-pc-linux-gamers/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-11",
-   "sum": "A round-up of PC-relevant TGA announcements, with a note that most should run well through Proton even without a native Linux build.",
-   "tp": [
-    "releases",
-    "steamos"
-   ]
-  },
-  {
-   "id": "bd-tga-winners",
-   "t": "GTA VI dominates The Game Awards 2026; Resident Evil wins Best Adaptation",
-   "u": "https://bloody-disgusting.com/video-games/3978176/grand-theft-auto-vi-dominates-the-game-awards-2026-zach-creggers-resident-evil-wins-best-adaptation/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "GTA VI took eight awards; the only horror winners were Little Nightmares VR and The Blood of Dawnwalker.",
-   "tp": [
-    "releases",
-    "horror"
-   ]
-  },
-  {
-   "id": "bd-re-veronica",
-   "t": "Resident Evil Veronica remake is coming Fall 2027",
-   "u": "https://bloody-disgusting.com/video-games/3978172/tga-2026-delve-into-the-horrors-of-resident-evil-veronica-coming-fall-2027-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "Capcom showed a new trailer for the Code Veronica remake with a Fall 2027 window.",
-   "tp": [
-    "horror"
-   ]
-  },
-  {
-   "id": "bd-re-requiem-dlc",
-   "t": "\"Echoes of Spencer\" DLC for Resident Evil Requiem launches March 19",
-   "u": "https://bloody-disgusting.com/video-games/3978150/tga-2026-echoes-of-spencer-dlc-announced-for-resident-evil-requiem-launching-march-19-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "Story DLC centred on Oswell E. Spencer, plus an animated series, Resident Evil Fragments.",
-   "tp": [
-    "horror"
-   ]
-  },
-  {
-   "id": "bd-mikami",
-   "t": "Shinji Mikami reveals Project Sanguis and Codename: Rain",
-   "u": "https://bloody-disgusting.com/video-games/3978143/tga-2026-resident-evil-creator-shinji-mikami-reveals-project-sanguis-and-codename-rain-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "Mikami's studio UNBOUND has two early-stage horror games in the works, published by SHIFT UP.",
-   "tp": [
-    "horror"
-   ]
-  },
-  {
-   "id": "bd-until-dawn-2",
-   "t": "New Until Dawn 2 trailer delves into a nightmare",
-   "u": "https://bloody-disgusting.com/video-games/3978163/tga-2026-new-trailer-for-until-dawn-2-delves-into-a-nightmare-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "A trailer focused on Yoona; Until Dawn 2 launches 28 January 2027 on PS5.",
-   "tp": [
-    "horror"
-   ]
-  },
-  {
-   "id": "bd-b4b2",
-   "t": "Back 4 Blood 2 officially announced for May 27",
-   "u": "https://bloody-disgusting.com/video-games/3978159/tga-2026-back-4-blood-2-officially-announced-coming-may-27-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "Turtle Rock's co-op zombie sequel gets a closed beta ahead of its 27 May 2027 launch.",
-   "tp": [
-    "horror",
-    "releases"
-   ]
-  },
-  {
-   "id": "bd-nakwon",
-   "t": "Nakwon: Last Paradise beta test set for March 10",
-   "u": "https://bloody-disgusting.com/video-games/3978166/tga-2026-march-10-beta-test-announced-for-nakwon-last-paradise-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "Mintrocket's zombie survival game opens a Steam beta on 10 March 2027.",
-   "tp": [
-    "horror"
-   ]
-  },
-  {
-   "id": "bd-dead-rising",
-   "t": "Frank West is back in Dead Rising Wreckoning, coming 2028",
-   "u": "https://bloody-disgusting.com/video-games/3978134/frank-west-is-back-in-dead-rising-wreckoning-coming-2028-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "A zombie-filled film lot is the setting for Frank West's return in 2028.",
-   "tp": [
-    "horror",
-    "releases"
-   ]
-  },
-  {
-   "id": "bd-lotf2",
-   "t": "Lords of the Fallen II releases April 29",
-   "u": "https://bloody-disgusting.com/video-games/3978154/tga-2026-lords-of-the-fallen-ii-rips-into-april-29-release-date-pre-orders-available-now-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "CI Games dated the sequel for 29 April 2027, with pre-orders open in three editions.",
-   "tp": [
-    "releases"
-   ]
-  },
-  {
-   "id": "bd-witchfire",
-   "t": "Dark fantasy shooter Witchfire fully launches February 16",
-   "u": "https://bloody-disgusting.com/video-games/3978139/tga-2026-dark-fantasy-roguelike-witchfire-fully-launches-february-16-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "The grimdark roguelike shooter leaves Early Access on 16 February 2027.",
-   "tp": [
-    "releases"
-   ]
-  },
-  {
-   "id": "bd-judas",
-   "t": "Ghost Story Games' Judas is coming in 2027",
-   "u": "https://bloody-disgusting.com/video-games/3978169/tga-2026-ghost-story-games-judas-coming-in-2027-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "A 2027 window and a trailer about alliances with former enemies.",
-   "tp": [
-    "releases"
-   ]
-  },
-  {
-   "id": "bd-duskbloods",
-   "t": "FromSoftware's The Duskbloods launches March 18 on Switch 2",
-   "u": "https://bloody-disgusting.com/video-games/3978147/tga-2026-switch-2-exclusive-the-duskbloods-launches-march-18-trailer/",
-   "s": "Bloody Disgusting",
-   "d": "2026-12-11",
-   "sum": "The multiplayer Souls-like is a Switch 2 exclusive.",
-   "tp": [
-    "releases"
    ]
   }
  ]
