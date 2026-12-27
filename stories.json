@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "stories": [
+  {
+   "id": "ph-aco-gfx13",
+   "t": "Mesa's ACO compiler begins seeing AMD GFX13 / RDNA5 enablement",
+   "u": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
+   "s": "Phoronix",
+   "d": "2026-12-26",
+   "sum": "AMD engineer Mengyang Liu opened a Mesa merge request adding initial GFX13 support to ACO, the Valve-started shader compiler used by RADV and RadeonSI, for upcoming RDNA5 GPUs.",
+   "tp": [
+    "perf",
+    "steamos"
+   ]
+  },
   {
    "id": "thn-anacron-backdoor",
    "t": "Google uncovers a Linux backdoor hidden in the anacron package shipped with Ubuntu and Debian",
@@ -733,39 +745,6 @@
    ]
   },
   {
-   "id": "thn-artex-nemesiis",
-   "t": "NemesIIS hackers use the ARTEX AI framework to hunt for ASP.NET keys",
-   "u": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "s": "The Hacker News",
-   "d": "2026-12-12",
-   "sum": "Microsoft saw attackers run ARTEX, an agentic offensive framework, on IIS servers compromised through the NemesIIS flaw. A planner hands short tasks to AI agents that run ordinary pentest tools, searching for machine keys, database credentials and Vault tokens and trying lateral movement and web shells.",
-   "tp": [
-    "ai-security"
-   ]
-  },
-  {
-   "id": "tc-safety-insiders",
-   "t": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "u": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "s": "TechCrunch",
-   "d": "2026-12-12",
-   "sum": "Former Anthropic employee Gavin Weinberg and former OpenAI safety employee Jasmine Wang joined Encode to push for laws that would slow frontier AI development. Encode co-sponsors California's SB 27, which would let the state limit compute for frontier AI research.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-oai-revenue",
-   "t": "OpenAI reportedly sees a major revenue slowdown",
-   "u": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "s": "TechCrunch",
-   "d": "2026-12-12",
-   "sum": "Citing the Wall Street Journal, TechCrunch reports OpenAI missed most of its November revenue targets, with enterprise sales about 42% below target. Possible causes include earlier price cuts and a weak reception to GPT 6.2, which Sam Altman acknowledged.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
    "id": "ph-radv-rt",
    "t": "Valve's RADV driver lands another ray-tracing optimization for Mesa 27.0",
    "u": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
@@ -775,40 +754,6 @@
    "tp": [
     "perf",
     "steamos"
-   ]
-  },
-  {
-   "id": "gol-heroic-3b3",
-   "t": "Heroic Games Launcher 3.0 Beta 3 adds Humble Bundle support",
-   "u": "https://www.gamingonlinux.com/2026/12/heroic-games-launcher-3-0-beta-3-adds-humble-bundle-support-plus-improvements-for-itch-io-and-epic-games/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-12",
-   "sum": "Also improves itch.io and Epic support; this is the last test build before 3.0 ships.",
-   "tp": [
-    "steamos"
-   ]
-  },
-  {
-   "id": "gol-proton-exp-dec11",
-   "t": "Proton Experimental updated with fixes for Attack on Titan 3, Hogwarts Legacy and others",
-   "u": "https://www.gamingonlinux.com/2026/12/proton-experimental-updated-with-fixes-for-attack-on-titan-3-hogwarts-legacy-and-others/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-12",
-   "sum": "Valve's 11 December Proton Experimental update adds fixes for a batch of Windows games.",
-   "tp": [
-    "steamos"
-   ]
-  },
-  {
-   "id": "gol-ge-proton-1118",
-   "t": "GE-Proton 11-18 brings improvements for controllers, Wayland and video playback",
-   "u": "https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-video-playback/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-12",
-   "sum": "The community Proton build updates Wine, DXVK and vkd3d-proton, with fixes for controllers, Wayland windowing and video playback.",
-   "tp": [
-    "steamos",
-    "perf"
    ]
   }
  ]
