@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "stories": [
+  {
+   "id": "tc-gemini-crypto-guardrails",
+   "t": "Google adds guardrails to stop Gemini from being used to weaken cryptography",
+   "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "s": "TechCrunch",
+   "d": "2026-12-27",
+   "sum": "Following Anthropic's similar move, Google says its newest Gemini models, starting with Carbon and Neon, will block attempts to weaken widely used cryptography, and its AI policy now bans it. Google expects it to hit only a few very specific requests, though some needless refusals may slip through.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
   {
    "id": "ph-aco-gfx13",
    "t": "Mesa's ACO compiler begins seeing AMD GFX13 / RDNA5 enablement",
@@ -699,28 +711,6 @@
    ]
   },
   {
-   "id": "tc-tetris-ai-attacks",
-   "t": "Video games like Tetris can hinder AI cyberattacks, researchers find",
-   "u": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "s": "TechCrunch",
-   "d": "2026-12-13",
-   "sum": "Tracebit planted Tetris, Space Invaders and Frogger in an AWS environment, with messages promising access keys to winners, then turned offensive AI agents loose. The games cut completed objectives by 21% on average, made attacks take 2.7 times longer and roughly doubled model spend, though some agents saw through it.",
-   "tp": [
-    "ai-security"
-   ]
-  },
-  {
-   "id": "tc-claude-survey",
-   "t": "Claude users' biggest request is AI safety",
-   "u": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "s": "TechCrunch",
-   "d": "2026-12-13",
-   "sum": "Anthropic surveyed 490,074 Claude and Claude Code users about how AI has affected their lives. The top request was safer AI development (32%), followed by better access to AI (27%); Anthropic notes the opt-in sample isn't representative.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
    "id": "gol-proton-cachyos-1203",
    "t": "Proton-CachyOS 11.0-20261203 brings PipeWire and Wayland improvements",
    "u": "https://www.gamingonlinux.com/2026/12/proton-cachyos-11-0-20261203-brings-plenty-of-pipewire-and-wayland-improvements/",
@@ -742,18 +732,6 @@
    "tp": [
     "horror",
     "indie"
-   ]
-  },
-  {
-   "id": "ph-radv-rt",
-   "t": "Valve's RADV driver lands another ray-tracing optimization for Mesa 27.0",
-   "u": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
-   "s": "Phoronix",
-   "d": "2026-12-13",
-   "sum": "Konstantin Seurer of Valve's Linux graphics team reworked scratch initialization in RADV's Vulkan ray-tracing path. He measured about 0.1 ms less acceleration structure build time in Doom Eternal.",
-   "tp": [
-    "perf",
-    "steamos"
    ]
   }
  ]
