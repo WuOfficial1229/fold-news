@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "stories": [
+  {
+   "id": "gol-steam-machine-top-2026",
+   "t": "The most played Steam Machine games of 2026",
+   "u": "https://www.gamingonlinux.com/2026/12/check-out-the-most-played-steam-machine-games-of-2026/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-31",
+   "sum": "From Steam's Best of 2026 (not yet final), the list splits into Platinum, Gold and Silver tiers. Platinum includes STAR WARS: Galactic Racer, The Witcher 3: Wild Hunt Remastered, Red Dead Redemption 2 and Baldur's Gate 3.",
+   "tp": [
+    "steam-machine",
+    "steamos"
+   ]
+  },
+  {
+   "id": "thn-anthropic-blocked-attack",
+   "t": "Anthropic also faced a cyberattack similar to the one behind Google's Gemini 4 code theft",
+   "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "s": "The Hacker News",
+   "d": "2026-12-31",
+   "sum": "Anthropic says it detected and blocked a similar attack and found no sign of stolen code, customer data or weights; Dario Amodei says security is the top priority for the new year. Researchers also found more fingerprinting in Claude's desktop and web apps, including a Sift fraud tracker.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "thn-numa-halopsa",
+   "t": "AI-assisted hackers abused the HaloPSA ticket API weeks before Halo2Shell's disclosure",
+   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "s": "The Hacker News",
+   "d": "2026-12-31",
+   "sum": "An operation using the Numa agent harness created anonymous HaloPSA tickets on December 3, 24 days before the Halo2Shell chain went public, in steps resembling the exploit's start. Separately, a crew hitting HaloPSA, PaperCut and ActiveMQ servers is dropping a Monero miner.",
+   "tp": [
+    "ai-security"
+   ]
+  },
+  {
+   "id": "gol-dead-zone-revive",
+   "t": "2012 Flash zombie game The Last Stand: The Dead Zone returns on Steam as Dead Zone Revive",
+   "u": "https://www.gamingonlinux.com/2026/12/2012-flash-game-the-last-stand-the-dead-zone-returns-on-steam-as-dead-zone-revive/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-31",
+   "sum": "Fans rebuilt the zombie survival game from scratch with the original creator's blessing; it's free on Steam with native Linux support. It keeps base-building and scavenging and adds new content and modern servers, with no pay-to-win.",
+   "tp": [
+    "horror",
+    "modding",
+    "indie"
+   ]
+  },
   {
    "id": "thn-gemini4-code-theft",
    "t": "Google confirms hackers stole Gemini 4 model code in a Christmas cyberattack",
@@ -624,52 +672,6 @@
    "sum": "Ekstrand proposed a common Vulkan runtime for Mesa's open drivers, like Gallium for OpenGL, to cut duplicated work, ease new Vulkan features and keep older games working. It's expected to take years.",
    "tp": [
     "perf",
-    "steamos"
-   ]
-  },
-  {
-   "id": "tc-google-titanium",
-   "t": "Google launches Titanium, its first dedicated frontier cyber model",
-   "u": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "s": "TechCrunch",
-   "d": "2026-12-16",
-   "sum": "Titanium is going to a limited group of partners. Google says five researchers and groups used it to find more than 100 zero-days in critical internet systems within 48 hours, and claims it beats OpenAI's GPT Astra and Anthropic's Claude Fable on several benchmarks.",
-   "tp": [
-    "ai-security",
-    "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-safety-sworn",
-   "t": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "u": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "s": "TechCrunch",
-   "d": "2026-12-16",
-   "sum": "In sworn statements for a lawsuit by four state attorneys general, former researchers say commercial pressure shaped safety decisions, including Anthropic revising its security policy shortly before launching Claude Opus 4 and OpenAI launch teams approving their own safety cases.",
-   "tp": [
-    "ai-platforms"
-   ]
-  },
-  {
-   "id": "tc-cognition-zellic",
-   "t": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "u": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "s": "TechCrunch",
-   "d": "2026-12-16",
-   "sum": "The maker of the Devin coding agent bought security firm Zellic and V12, an autonomous app-security agent spun out of it. It follows Cognition's purchase of Corridor Security less than two months ago.",
-   "tp": [
-    "ai-tools",
-    "ai-security"
-   ]
-  },
-  {
-   "id": "gol-faugus-gog",
-   "t": "Faugus Launcher 2.6.5 brings full GOG support",
-   "u": "https://www.gamingonlinux.com/2026/12/faugus-launcher-2-6-5-brings-full-gog-support/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-16",
-   "sum": "The Linux launcher now signs in to GOG and installs, updates, repairs and removes games, replacing GOG Galaxy. It also adds cloud saves for GOG and Epic games and lets you change install locations.",
-   "tp": [
     "steamos"
    ]
   }
