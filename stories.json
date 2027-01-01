@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "stories": [
+  {
+   "id": "thn-claude-sift-titles",
+   "t": "Anthropic admits sharing Claude chat titles with a fraud detection firm for 2.5 years",
+   "u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "s": "The Hacker News",
+   "d": "2027-01-01",
+   "sum": "Anthropic says it unintentionally sent chat, project and artifact titles, and in some cases mobile location data, to fraud vendor Sift for over two years. Sift says it doesn't train on the titles; Anthropic is fixing it and working to delete the data. Similar concerns are raised about ChatGPT's and WhatsApp's Mac apps.",
+   "tp": [
+    "ai-security",
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "gol-ea-sony-ai-data",
+   "t": "Electronic Arts and Sony both now use player data to help train AI",
+   "u": "https://www.gamingonlinux.com/2026/12/electronic-arts-and-sony-both-now-use-user-data-to-help-train-ai/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-30",
+   "sum": "EA's December 17 user agreement update allows data from its services to train AI and machine learning systems. Sony's privacy policy, revised in August and only announced in late December, allows the same; neither offers an opt-out.",
+   "tp": [
+    "ai-platforms"
+   ]
+  },
+  {
+   "id": "gol-zombillionaire",
+   "t": "Incremental zombie FPS ZOMBILLIONAIRE arrives January 20",
+   "u": "https://www.gamingonlinux.com/2026/12/viral-crazy-incremental-fps-zombillionaire-set-to-arrive-january-20-2027/",
+   "s": "GamingOnLinux",
+   "d": "2026-12-31",
+   "sum": "A solo-developed incremental FPS where you mow down millions of oil-filled zombies to fund upgrades. It launches January 20, 2027, and runs on Linux via Proton.",
+   "tp": [
+    "horror",
+    "indie"
+   ]
+  },
   {
    "id": "gol-steam-machine-top-2026",
    "t": "The most played Steam Machine games of 2026",
@@ -580,18 +615,6 @@
    ]
   },
   {
-   "id": "gol-steam-machine-2tb",
-   "t": "Upgrading the Steam Machine to 2TB: surgery completed",
-   "u": "https://www.gamingonlinux.com/2026/12/upgrading-the-steam-machine-to-2tb-surgery-completed/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-17",
-   "sum": "GamingOnLinux swapped a Steam Machine's 512GB drive for an Acer Predator GM7 2TB SSD (£309.99). With an iFixit guide the job was simple, and reinstalling SteamOS from USB took under 30 minutes; the only snag was a dropped standoff screw.",
-   "tp": [
-    "steam-machine",
-    "steamos"
-   ]
-  },
-  {
    "id": "gol-cyber-knights-mods",
    "t": "XCOM-like Cyber Knights: Flashpoint gets modding support",
    "u": "https://www.gamingonlinux.com/2026/12/the-excellent-xcom-like-cyber-knights-flashpoint-gets-modding-support/",
@@ -604,18 +627,6 @@
    ]
   },
   {
-   "id": "thn-agent-skill-squat",
-   "t": "AI agents at Fortune 500 firms download researcher-planted packages in supply chain experiment",
-   "u": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "s": "The Hacker News",
-   "d": "2026-12-17",
-   "sum": "Bloom Security registered unclaimed package names that AI agent skills referenced and published harmless placeholders; agents at enterprises including Fortune 500 firms pulled them over 200,000 times in 48 hours. Across five skill marketplaces they found 3,749 dangling references, 2,692 of them free to register.",
-   "tp": [
-    "ai-security",
-    "ai-tools"
-   ]
-  },
-  {
    "id": "thn-servicenow-ai",
    "t": "Critical ServiceNow AI Platform bug exploited, allowing unauthenticated code execution",
    "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
@@ -624,55 +635,6 @@
    "sum": "ServiceNow patched three AI Platform flaws, including a CVSS 9.3 sandbox escape (CVE-2026-138442) that lets an unauthenticated user run arbitrary code. The company saw limited exploitation before the fix.",
    "tp": [
     "ai-security"
-   ]
-  },
-  {
-   "id": "tc-claude-voice-tasks",
-   "t": "Claude will now let you trigger tasks and write emails by voice",
-   "u": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "s": "TechCrunch",
-   "d": "2026-12-17",
-   "sum": "You can now hand Claude tasks by voice, like building a deck or updating a spreadsheet, and keep talking while it works. There's also dictation in 60 languages, a Quick Write tool for spoken email replies and a beta Live Translate on Android and iOS; Anthropic says no audio is stored.",
-   "tp": [
-    "ai-platforms",
-    "ai-tools",
-    "fold"
-   ]
-  },
-  {
-   "id": "gol-steam-client-dec17",
-   "t": "Steam client update improves Offline Mode, Steam Input and Big Picture Mode",
-   "u": "https://www.gamingonlinux.com/2026/12/steam-client-update-improves-offline-mode-steam-input-big-picture-mode-and-lots-of-bug-fixes/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-17",
-   "sum": "Valve's stable Steam update saves achievement icons and avatars for Offline Mode and lets Big Picture go offline without internet. For SteamOS and the Steam Machine it restores the Switch to Desktop option during setup, moves the slow-charger notice to Settings > Power and fixes the Remote Play cursor when streaming from a Deck or Steam Machine.",
-   "tp": [
-    "steamos",
-    "steam-machine"
-   ]
-  },
-  {
-   "id": "gol-sanitarium-enhanced",
-   "t": "Psychological horror adventure Sanitarium Enhanced is out now",
-   "u": "https://www.gamingonlinux.com/2026/12/psychological-point-and-click-horror-adventure-sanitarium-enhanced-is-out-now/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-17",
-   "sum": "The 1998 point-and-click horror classic returns with widescreen, a hint mode, smoother movement for high-refresh displays, full controller support and an extras gallery. It runs through Proton and is rated Playable on Steam Deck and Steam Machine.",
-   "tp": [
-    "horror",
-    "steamos"
-   ]
-  },
-  {
-   "id": "gol-vulkan-runtime",
-   "t": "Faith Ekstrand of Collabora thinks it's time for a new Vulkan runtime for GPU drivers",
-   "u": "https://www.gamingonlinux.com/2026/12/faith-ekstrand-of-collabora-thinks-its-time-for-a-new-vulkan-runtime-for-gpu-drivers/",
-   "s": "GamingOnLinux",
-   "d": "2026-12-17",
-   "sum": "Ekstrand proposed a common Vulkan runtime for Mesa's open drivers, like Gallium for OpenGL, to cut duplicated work, ease new Vulkan features and keep older games working. It's expected to take years.",
-   "tp": [
-    "perf",
-    "steamos"
    ]
   }
  ]
